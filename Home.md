@@ -4,5 +4,5 @@ Cleanup Courses is a moodle plugin, which has the purpose to help you with getti
 * Create backups of the course
 * Delete the course
 
-This documentation is structured as follows. If you are interested, how to install and configure the plugin to use your custom workflow, then read the [[Documentation for Administrators|doc-admin]].
-If you are interested in extending the functionality by developing own subplugin or contributing to the core please be referred to the [[Documentation for Developers|doc-dev]].
+This documentation is structured as follows. If you are interested, how to install and configure the plugin to use your custom workflow, then read the [[Documentation for Administrators|Documentation-for-Administrators]].
+If you are interested in extending the functionality by developing own subplugin or contributing to the core please be referred to the [[Documentation for Developers|Documentation-for-Developers]].
