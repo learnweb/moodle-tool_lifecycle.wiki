@@ -4,8 +4,9 @@ Each trigger subplugin has to include some boilerplate code in order to work.
 
 ### db files ##
 
-In the following code segments <yourtrigger> has to be replaced by the name of your subplugin!
-Create an install.php like:
+In the following code segments `<yourtrigger>` has to be replaced by the name of your subplugin!
+
+Create an **install.php** like:
 
     use tool_cleanupcourses\manager\trigger_manager;
 
@@ -15,7 +16,7 @@ Create an install.php like:
         trigger_manager::register('<yourtrigger>');
     }
 
-Create an uninstall.php like:
+Create an **uninstall.php** like:
 
     use tool_cleanupcourses\manager\trigger_manager;
 
