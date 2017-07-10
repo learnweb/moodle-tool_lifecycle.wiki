@@ -50,7 +50,7 @@ Then, the function `check_course($course)` has to be implemented. $course repres
 
 ### version.php ###
 
-The version.php should contain at least the following values:
+The *version.php* should contain at least the following values:
 
     defined('MOODLE_INTERNAL') || die;
 
