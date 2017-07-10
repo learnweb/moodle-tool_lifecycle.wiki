@@ -26,7 +26,7 @@ Create a file **db/uninstall.php** like:
 
 ### lang file ###
 
-Create a file **lang/en/cleanupcoursetrigger_<yourtrigger>.php** containing at least:
+Create a file **lang/en/cleanupcoursestrigger_<yourtrigger>.php** containing at least:
 
     $string['pluginname'] = '...';
 
