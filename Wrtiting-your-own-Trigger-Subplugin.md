@@ -1,6 +1,4 @@
-## Required code ##
-
-Each trigger subplugin has to include some boilerplate code in order to work.
+Each trigger subplugin needs the following files in order to work:
 
 ### db files ###
 
