@@ -33,6 +33,15 @@ Then, the function `process_course($course)` has to be implemented. $course repr
 
 This function is optional, but has to be implemented if `process_course()` returns `step_response::waiting()` in some cases. The function works in the same way as `process_course()`, but it is only called for courses in state `waiting`.
 
+## bulk operations ##
+ If you want to do some work, independent of a specific course, such as bundling emails to users before sending them out you can use the two methods `pre_processing_bulk_operation()` and `post_processing_bulk_operation()`. The first one is called before calling `process_course()` and `process_waiting_course()` for every single course. The second one is called afterwards.
+
+## get_subpluginname ##
+
+This method has to be implemented. It returns the technical name of your step subplugin, which is equivalent to the name of the folder of your subplugin.
+
+## 
+
 # version.php #
 
 The *version.php* should contain at least the following values:
