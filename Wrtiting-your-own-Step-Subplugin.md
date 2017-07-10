@@ -5,13 +5,13 @@ Each step subplugin needs some files in order to work. There are some features o
    * `get_subpluginname(...)`
 * [version.php](#version.php)
 
-## lang file ##
+# lang file #
 
 Create a file **lang/en/cleanupcoursesstep_<yourstep>.php** containing at least:
 
     $string['pluginname'] = '...';
 
-## lib.php ##
+# lib.php #
 
 This file contains the logic of your step. It contains a class which extends the **libbase** interface, specifying the available API functions. The header of this file should look like:
 
@@ -22,18 +22,18 @@ This file contains the logic of your step. It contains a class which extends the
 
     class <yourstep> implements libbase {
 
-### process_course ###
+## process_course ##
 
 Then, the function `process_course($course)` has to be implemented. $course represents the returned object of a `get_course($id)` call. The function executes some work and then return one of three possible results:
 * `return step_response::proceed()`: This return value tells the core API that the step is finished processing the course and the process can be proceeded to the next step.
 * `return step_response::waiting()`: This return value tells the core API that the step has not finished processing with the course. It is probably waiting for some user input. See [process_waiting_course()](#process_waiting_course) and [interactionlib.php](#interactionlib.php), if you want to use this state.
 * `return step_response::rollback()`: This return value tells the core API that the deprovision process for this course is canceled and all changes made to the course so far, should be rolled back. (The rollback of changes is not yet implemented! Currently, the process is simply terminated.)
 
-### process_waiting_course ###
+## process_waiting_course ##
 
 This function is optional, but has to be implemented if `process_course()` returns `step_response::waiting()` in some cases. The function works in the same way as `process_course()`, but it is only called for courses in state `waiting`.
 
-## version.php ##
+# version.php #
 
 The *version.php* should contain at least the following values:
 
