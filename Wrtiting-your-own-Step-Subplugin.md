@@ -5,13 +5,30 @@ Each step subplugin needs some files in order to work. There are some features o
    * `get_subpluginname(...)`
 * [version.php](#version.php)
 
-# lang file #
+# Functionality of a subplugin #
+
+Each step can specify a bunch of actions, which are executed for courses being at this step. Relevant functions for this purpose are placed within the lib.php and are the following:
+* [process_course()](#process_course())
+* [process_waiting_course()](#process_waiting_course)
+* [pre_processing_bulk_operation()](#pre_processing_bulk_operation)
+* [post_processing_bulk_operation()](#post_processing_bulk_operation)
+
+Further each step can specify some settings for a step instance. For this functionality three methods are of interest:
+* [instance_settings()](#instance_settings)
+* [extend_add_instance_form_definition()](#extend_add_instance_form_definition)
+* [extend_add_instance_form_definition_after_data()](#extend_add_instance_form_definition_after_data)
+
+Further, each step subplugin can specify possible interactions with the user. *TODO:* Describe interactionlib
+
+# File structure #
+
+## lang file ##
 
 Create a file **lang/en/cleanupcoursesstep_<yourstep>.php** containing at least:
 
     $string['pluginname'] = '...';
 
-# lib.php #
+## lib.php ##
 
 This file contains the logic of your step. It contains a class which extends the **libbase** interface, specifying the available API functions. The header of this file should look like:
 
@@ -22,27 +39,25 @@ This file contains the logic of your step. It contains a class which extends the
 
     class <yourstep> implements libbase {
 
-## process_course ##
+### process_course() ###
 
 Then, the function `process_course($course)` has to be implemented. $course represents the returned object of a `get_course($id)` call. The function executes some work and then return one of three possible results:
 * `return step_response::proceed()`: This return value tells the core API that the step is finished processing the course and the process can be proceeded to the next step.
 * `return step_response::waiting()`: This return value tells the core API that the step has not finished processing with the course. It is probably waiting for some user input. See [process_waiting_course()](#process_waiting_course) and [interactionlib.php](#interactionlib.php), if you want to use this state.
 * `return step_response::rollback()`: This return value tells the core API that the deprovision process for this course is canceled and all changes made to the course so far, should be rolled back. (The rollback of changes is not yet implemented! Currently, the process is simply terminated.)
 
-## process_waiting_course ##
+### process_waiting_course() ###
 
 This function is optional, but has to be implemented if `process_course()` returns `step_response::waiting()` in some cases. The function works in the same way as `process_course()`, but it is only called for courses in state `waiting`.
 
-## bulk operations ##
+### *_processing_bulk_operations() ###
  If you want to do some work, independent of a specific course, such as bundling emails to users before sending them out you can use the two methods `pre_processing_bulk_operation()` and `post_processing_bulk_operation()`. The first one is called before calling `process_course()` and `process_waiting_course()` for every single course. The second one is called afterwards.
 
-## get_subpluginname ##
+### get_subpluginname() ###
 
 This method has to be implemented. It returns the technical name of your step subplugin, which is equivalent to the name of the folder of your subplugin.
 
-## 
-
-# version.php #
+## version.php ##
 
 The *version.php* should contain at least the following values:
 
