@@ -10,8 +10,8 @@ Each step subplugin needs some files in order to work. There are some features o
 Each step can specify a bunch of actions, which are executed for courses being at this step. Relevant functions for this purpose are placed within the lib.php and are the following:
 * [process_course()](#process_course())
 * [process_waiting_course()](#process_waiting_course)
-* [pre_processing_bulk_operation()](#pre_processing_bulk_operation)
-* [post_processing_bulk_operation()](#post_processing_bulk_operation)
+* [pre_processing_bulk_operation()](#_processing_bulk_operation)
+* [post_processing_bulk_operation()](#_processing_bulk_operation)
 
 Further each step can specify some settings for a step instance. For this functionality three methods are of interest:
 * [instance_settings()](#instance_settings)
@@ -50,7 +50,7 @@ Then, the function `process_course($course)` has to be implemented. $course repr
 
 This function is optional, but has to be implemented if `process_course()` returns `step_response::waiting()` in some cases. The function works in the same way as `process_course()`, but it is only called for courses in state `waiting`.
 
-### *_processing_bulk_operations() ###
+### *_processing_bulk_operation() ###
  If you want to do some work, independent of a specific course, such as bundling emails to users before sending them out you can use the two methods `pre_processing_bulk_operation()` and `post_processing_bulk_operation()`. The first one is called before calling `process_course()` and `process_waiting_course()` for every single course. The second one is called afterwards.
 
 ### get_subpluginname() ###
