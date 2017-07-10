@@ -13,7 +13,7 @@ Create a file **lang/en/cleanupcoursesstep_<yourstep>.php** containing at least:
 
 ### lib.php ###
 
-This file contains the logic of your step. It contains a class which extends the **base** interface, specifying the available API functions. The header of this file should look like:
+This file contains the logic of your step. It contains a class which extends the **libbase** interface, specifying the available API functions. The header of this file should look like:
 
     namespace tool_cleanupcourses\step;
     use tool_cleanupcourses\response\step_response;
@@ -22,10 +22,10 @@ This file contains the logic of your step. It contains a class which extends the
 
     class <yourstep> implements libbase {
 
-Then, the function `check_course($course)` has to be implemented. $course represents the returned object of a `get_course($id)` call. The function can return one of three possible results:
-* `return trigger_response::next()`: This return value tells the core API that the trigger does not want to launch the deprovision process for this course. The API proceeds with asking the next trigger subplugin.
-* `return trigger_response::exclude()`: This return value tells the core API that this course should be excluded from the deprovision process for this course. This is no permanent exclusion. Thus, the trigger plugin is asked every time if this exclusion has changed.
-* `return trigger_response::trigger()`: This return value tells the core API that the deprovision process for this course should be started.
+Then, the function `process_course($course)` has to be implemented. $course represents the returned object of a `get_course($id)` call. The function executes some work and then return one of three possible results:
+* `return step_response::proceed()`: This return value tells the core API that the step is finished processing the course and the process can be proceeded to the next step.
+* `return step_response::waiting()`: This return value tells the core API that the step has not finished processing with the course. It is probably waiting for some user input. See [process_waiting()](#process_waiting) and [interactionlib.php](#interactionlib.php), if you want to use this state.
+* `return step_response::rollback()`: This return value tells the core API that the deprovision process for this course is canceled and all changes made to the course so far, should be rolled back. (The rollback of changes is not yet implemented! Currently, the process is simply terminated.)
 
 ### version.php ###
 
