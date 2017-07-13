@@ -7,16 +7,22 @@ Each step subplugin needs some files in order to work. There are some features o
 
 # Functionality of a subplugin #
 
+## Course Processing ##
+
 Each step can specify a bunch of actions, which are executed for courses being at this step. Relevant functions for this purpose are placed within the lib.php and are the following:
 * [process_course()](#process_course())
 * [process_waiting_course()](#process_waiting_course)
 * [pre_processing_bulk_operation()](#_processing_bulk_operation)
 * [post_processing_bulk_operation()](#_processing_bulk_operation)
 
+## Define Settings ##
+
 Further each step can specify some settings for a step instance. For this functionality three methods are of interest:
 * [instance_settings()](#instance_settings)
 * [extend_add_instance_form_definition()](#extend_add_instance_form_definition)
 * [extend_add_instance_form_definition_after_data()](#extend_add_instance_form_definition_after_data)
+
+## Interaction with users ##
 
 Further, each step subplugin can specify possible interactions with the user. *TODO:* Describe interactionlib
 
