@@ -24,7 +24,7 @@ Further each step can specify some settings for a step instance. For this functi
 
 ## Interaction with users ##
 
-Further, each step subplugin can specify possible interactions with the user. *TODO:* Describe interactionlib
+To offer a central location for all user interactions, each step subplugin is allowed to specify the way of interaction within an optional [interactionlib.php](#interactionlib.php)
 
 # File structure #
 
@@ -33,6 +33,9 @@ Further, each step subplugin can specify possible interactions with the user. *T
 Create a file **lang/en/cleanupcoursesstep_<yourstep>.php** containing at least:
 
     $string['pluginname'] = '...';
+
+## interactionlib.php ##
+
 
 ## lib.php ##
 
