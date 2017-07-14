@@ -24,7 +24,7 @@ Further each step can specify some settings for a step instance. For this functi
 
 ## Interaction with users ##
 
-To offer a central location for all user interactions, each step subplugin is allowed to specify the way of interaction within an optional [interactionlib.php](#interactionlib.php)
+To offer a central location for all user interactions, each step subplugin is allowed to specify the way of interaction within an optional [interactionlib.php](#interactionlibphp)
 
 # File structure #
 
