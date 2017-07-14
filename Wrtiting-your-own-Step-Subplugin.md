@@ -36,6 +36,24 @@ Create a file **lang/en/cleanupcoursesstep_<yourstep>.php** containing at least:
 
 ## interactionlib.php ##
 
+When an interactionlib.php is defined, the user can get a list of all courses, which are currently at this step and which await information from the user. This list is provided via the view.php from the core plugin and adds a set of action tools to each course, which can be triggered by the user.
+
+### get_relevant_capability() ###
+
+This function returns the capability string, which should be used for determining whether the user should have access to this course, within the view.php.
+
+### show_relevant_courses_instance_dependent() ###
+
+The view.php always has to be called with the id of the step instance as "stepid" parameter. While some step subplugins might want to show the list of courses dependent on this single step instance, some others might want to show all courses for this step subplugin, independent on the particular instance the course is currently at.
+* *true*: Only those courses of the given step instance are shown to the user.
+* *false* (default): All courses of the all instances of this step subplugin are shown to the user.
+
+### get_action_tools() ###
+
+### get_status_message() ###
+
+### handle_interaction() ###
+
 
 ## lib.php ##
 
