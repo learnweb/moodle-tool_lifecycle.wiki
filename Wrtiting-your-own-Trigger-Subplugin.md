@@ -1,4 +1,4 @@
-Each trigger subplugin needs the following files in order to work:
+To create a new trigger subplugin, start with creating a subfolder in the folder trigger. Each trigger subplugin needs the following files in order to work:
 
 ### db files ###
 
