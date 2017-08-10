@@ -1,4 +1,12 @@
-To create a new trigger subplugin, start with creating a subfolder in the folder trigger. Each trigger subplugin needs the following files in order to work:
+To create a new trigger subplugin, start with creating a subfolder in the folder trigger. Each trigger subplugin needs some files in order to work. There are some features of the API, which are optional. In the following you will find a description of all available features. The minimal requirements for a working step subplugin are:
+
+* [db files](#db-file)
+   * db/install.php
+   * db/uninstall.php
+* [lang file](#lang-file)
+* [lip.php](#lib.php) with the functions:
+   * `check_course(...)`
+* [version.php](#version.php)
 
 ### db files ###
 
