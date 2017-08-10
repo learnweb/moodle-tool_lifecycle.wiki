@@ -1,9 +1,9 @@
 To create a new step subplugin, start with creating a subfolder in the folder step. Each step subplugin needs some files in order to work. There are some features of the API, which are optional. In the following you will find a description of all available features. The minimal requirements for a working step subplugin are:
 * [lang file](#lang-file)
-* [lip.php](#lib.php) with the functions:
+* [lip.php](#libphp) with the functions:
    * `process_course(...)`
    * `get_subpluginname(...)`
-* [version.php](#version.php)
+* [version.php](#versionphp)
 
 # Functionality of a subplugin #
 
