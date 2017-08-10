@@ -5,7 +5,7 @@ To create a new step subplugin, start with creating a subfolder in the folder st
    * [`get_subpluginname(...)`](#get_subpluginname)
 * [version.php](#versionphp)
 
-# Functionality of a subplugin #
+# Functionality of a step subplugin #
 
 ## Course Processing ##
 
