@@ -4,9 +4,9 @@ To create a new trigger subplugin, start with creating a subfolder in the folder
    * db/install.php
    * db/uninstall.php
 * [lang file](#lang-file)
-* [lip.php](#lib.php) with the functions:
+* [lip.php](#libphp) with the functions:
    * `check_course(...)`
-* [version.php](#version.php)
+* [version.php](#versionphp)
 
 ### db files ###
 
