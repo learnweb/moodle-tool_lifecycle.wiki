@@ -48,7 +48,7 @@ Be aware that there can only be one process for a course at the time. This is wh
 
 ## What happens if a process is started for my course.
 If a course meets all requirements by the triggers of the workflow, a process will be started for this course. In this process all steps are executed one by one. If you are tackling the use case to get rid of old courses, there might be quite a lot of courses to process initially. For this reason many subplugins, which have time consuming tasks (such as creating a backup or deleting a course) are done in small batches. Others such as sending a mail to the teachers of your old courses on the other hand are done together to not spam your teachers with one mail every minute.
-All currently running courses can be viewed under  **Site Administration > Plugins > Admin Tools > Life Cycle > Active Processes**
+All currently running courses can be viewed under  **Site Administration > Plugins > Admin Tools > Life Cycle > Active Processes**.
 
 ## I need to alter an active workflow. What do I do?
 Active workflows can not be altered in any way. This might completely screw up already running processes. Instead the right way is to disable your workflow, copy it, alter the copy and activate it again. 
@@ -56,9 +56,15 @@ For disabling a workflow you are offered to possibilities:
 * Disable workflow (processes keep running): This will just prevent any new process to be started. Usually we recommend you to select this alternative!
 * Disable workflow (abort processes. Maybe unsafe!): This terminates (performs a rollback) on all running processes of this workflow, before disabling it. This could irritate your users, for instance if they received a email and navigate to the self-service to respond to the system, but there is no longer a process for this course. However, if you made a mistake in the definition of your workflow and definitely want no process to be executed any further, this is the option to go! :)
 For disabled/deactivated workflows no new process will be started. However, depending on your choice, already running processes will continue running under the old workflow definition.
-Hint: To not lose the overview of all your workflow variants, you should add version numbers to the title of your workflows.
+
+All deactivated workflows are stored under **Site Administration > Plugins > Admin Tools > Life Cycle > Deactivated Workflows**.
 
 Of course, you can also first copy an active workflow and work on a new version before you disable the old one. So if you need a certain task to continue without any break, this will reduce the down time of your task.
 
+Hint: To not lose the overview of all your workflow variants, you should add version numbers to the title of your workflows.
+
 # What are manual workflows?
 Manual workflows are tasks, which are not run automatically but are offered as a self-service to your users. To create a manual workflow you have to add a manual trigger to it. A manual trigger defines the capability a user must have in the context of the course in order to be allow to perform the action of starting a process of this manual workflow for the course. The teacher is able to reach this self-service page through every courses' course administration (**Course Administration > Course Life Cycle**). There they see all their courses including the current processing state the courses are in currently running processes. They also have the possibility to interact with the processes, if required (for instance by the email step) and they can start new processes if you configured manual workflows and they have the right to do so.
+
+# Where are the created backups?
+The backups created by the step `createbackup` are not stored in the general backup store or in the moodle files folder but in a separate folder in your Moodledata under lifecycle_backups. This way you could put it on a different server by mounting another drive into this location. Through the moodle administration, you are able to view all created backups on the site **Site Administration > Plugins > Admin Tools > Life Cycle > Course Backups**. There you are also able to directly restore the selected backups.
