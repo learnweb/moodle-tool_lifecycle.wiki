@@ -58,5 +58,7 @@ For disabling a workflow you are offered to possibilities:
 For disabled/deactivated workflows no new process will be started. However, depending on your choice, already running processes will continue running under the old workflow definition.
 Hint: To not lose the overview of all your workflow variants, you should add version numbers to the title of your workflows.
 
+Of course, you can also first copy an active workflow and work on a new version before you disable the old one. So if you need a certain task to continue without any break, this will reduce the down time of your task.
+
 # What are manual workflows?
 Manual workflows are tasks, which are not run automatically but are offered as a self-service to your users. To create a manual workflow you have to add a manual trigger to it. A manual trigger defines the capability a user must have in the context of the course in order to be allow to perform the action of starting a process of this manual workflow for the course. The teacher is able to reach this self-service page through every courses' course administration (**Course Administration > Course Life Cycle**). There they see all their courses including the current processing state the courses are in currently running processes. They also have the possibility to interact with the processes, if required (for instance by the email step) and they can start new processes if you configured manual workflows and they have the right to do so.
