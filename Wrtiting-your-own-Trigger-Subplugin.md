@@ -1,3 +1,5 @@
+For the start, you can also have a look at the implementation of a [[Dummy Trigger || https://github.com/learnweb/moodle-lifecycletrigger_dummy]]. In the following, we outline what you have to do to implement your own functionality into it.
+
 To create a new trigger subplugin, start with creating a subfolder in the folder trigger. Each trigger subplugin needs some files in order to work. There are some features of the API, which are optional. In the following you will find a description of all available features. The minimal requirements for a working step subplugin are:
 
 * [db files](#db-file)
