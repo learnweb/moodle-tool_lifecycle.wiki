@@ -1,1 +1,7 @@
-So far, this list is empty. If you want to contribute your subplugin, just add the link to its github-Repository below.
+# Trigger
+
+## Course has no User of a specific role (for instance teacher)
+Link: [https://github.com/learnweb/moodle-cleanupcoursestrigger_byrole](https://github.com/learnweb/moodle-cleanupcoursestrigger_byrole)
+This plugin determines for each course if at least one responsible role is present the course. If no responsible person is left for a specific time duration a process will be triggered.
+
+# Steps
