@@ -8,3 +8,10 @@
 **Maintainer**: Universtity of Münster
 
 # Steps
+
+## Move to category
+**Link:** https://github.com/uniwue-rz/moodle-lifecyclestep_movecategory
+
+**Description:** This plugin moves the triggered courses to a configurable category. At the Univiersity of Würzburg, we use it to move courses to an invisible category before we finally delete the.
+
+**Maintainer**: Universtity of Würzburg
