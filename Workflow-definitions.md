@@ -13,3 +13,7 @@ This definition is called at every 2nd of May and will start a process for every
 If a process is started, first all teachers are contacted via email, if they still need the respective course. If they do not respond in a specified time frame, first a backup will be created for the course. Afterwards, the course will be deleted.
 
 File: [DeleteCourses.zip](https://github.com/learnweb/moodle-tool_lifecycle/files/3173891/DeleteCourses.zip)
+
+BPMN-Model of this workflow (Hide course currently missing): 
+[courses-bpmn.pdf](https://github.com/learnweb/moodle-tool_lifecycle/files/3232835/courses-bpmn.pdf)
+
