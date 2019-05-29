@@ -15,5 +15,5 @@ If a process is started, first all teachers are contacted via email, if they sti
 File: [DeleteCourses.zip](https://github.com/learnweb/moodle-tool_lifecycle/files/3173891/DeleteCourses.zip)
 
 BPMN-Model of this workflow (Hide course, wait and reminder currently missing): 
-[Delete courses BPMN](https://github.com/learnweb/moodle-tool_lifecycle/files/3232835/courses-bpmn.pdf)
+[Delete courses BPMN.pdf](https://github.com/learnweb/moodle-tool_lifecycle/files/3232835/courses-bpmn.pdf)
 
