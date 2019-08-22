@@ -15,3 +15,10 @@
 **Description:** This plugin moves the triggered courses to a configurable category. At the University of Würzburg, we use it to move courses to an invisible category before we finally delete them.
 
 **Maintainer**: University of Würzburg
+
+## Make course invisible
+**Link:** https://github.com/learnweb/moodle-lifecyclestep_makeinvisible
+
+**Description:** This plugins makes a course invisible to students. In case of a rollback, the course is set to the previous visibility state.
+
+**Maintainer**: University of Münster
