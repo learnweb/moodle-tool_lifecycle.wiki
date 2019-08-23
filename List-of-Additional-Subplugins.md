@@ -1,7 +1,7 @@
 # Trigger
 
 ## Course has no User of a specific role (for instance teacher)
-**Link:** [https://github.com/learnweb/moodle-cleanupcoursestrigger_byrole](https://github.com/learnweb/moodle-cleanupcoursestrigger_byrole)
+**Link:** [https://github.com/learnweb/moodle-lifecycletrigger_byrole](https://github.com/learnweb/moodle-lifecycletrigger_byrole)
 
 **Description:** For this plugin, you can set a role of a responsible person, for instance the role 'teacher'. This plugin then determines for each course if at least one person with the respective role is enrolled in the course. If no responsible person is left for a specific time duration a process will be triggered.
 
