@@ -19,6 +19,13 @@
 ## Make course invisible
 **Link:** https://github.com/learnweb/moodle-lifecyclestep_makeinvisible
 
-**Description:** This plugins makes a course invisible to students. In case of a rollback, the course is set to the previous visibility state.
+**Description:** This plugin makes a course invisible to students. In case of a rollback, the course is set to the previous visibility state.
+
+**Maintainer**: University of Münster
+
+## Admin approve
+**Link:** https://github.com/learnweb/moodle-lifecyclestep_adminapprove
+
+**Description:** This plugins adds a step which lets the admin decide manually, whether a course should be proceeded or rolled back.
 
 **Maintainer**: University of Münster
