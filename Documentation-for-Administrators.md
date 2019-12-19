@@ -1,7 +1,7 @@
 # Installation
 Download the plugin through Github or soon through the Moodle Plugin Directory.
 Put the contents of the plugin in the folder `admin/tool/lifecycle`. (Make sure you write lifecycle with an **f** ;) )
-A small set of useful subplugins is already contained in the basic installation. If you need additional plugins you can find a list of available plugins here: [[List of Subplugins|List-of-Subplugins]]
+A small set of useful subplugins is already contained in the basic installation. If you need additional plugins you can find a list of available plugins here: [[List of Subplugins|List-of-Additional-Subplugins]]
 
 There are two different kinds of subplugins:
 * Step subplugins go under `admin/tool/lifecycle/step`.
