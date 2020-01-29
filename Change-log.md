@@ -1,3 +1,6 @@
+## v3.8-r2 (2019210100)
+* Introduced new config for the backup path of lifecycle backups
+* Throw exception in process_waiting_course if called and not overridden
 
 ## v3.8-r1 (2019120200)
 
