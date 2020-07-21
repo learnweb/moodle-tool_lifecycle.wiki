@@ -5,6 +5,6 @@ The plugin follows the idea that there are two different kinds of tasks to be do
 
 To be able to develop new subplugins, which bring in the functionality you need in your cleanup process, both subplugin types specify an API, which can be used. This way, new subplugins should integrate smoothly into the existing cleanupcourses plugin.
 
-[[Writing your own Trigger Subplugin|Wrtiting-your-own-Trigger-Subplugin]]
+[[Writing your own Trigger Subplugin|Writing-your-own-Trigger-Subplugin]]
 
-[[Writing your own Step Subplugin|Wrtiting-your-own-Step-Subplugin]]
+[[Writing your own Step Subplugin|Writing-your-own-Step-Subplugin]]
