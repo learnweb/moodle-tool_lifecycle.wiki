@@ -10,7 +10,7 @@ There are two different kinds of subplugins:
 What those subplugins do is explained later. For the start, it is enough if you just install the main plugin!
 
 # How to start?
-The plugin has mainly administration pages. There are in total five administration pages. The most important for the beginning is the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**.
+The plugin has mainly administration pages. There are in total six administration pages (or more in case of adming pages provided by subplugins). The most important for the beginning is the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**.
 ![image](https://user-images.githubusercontent.com/9437254/57633143-581e2380-75a3-11e9-817d-8820a65eb046.png)
 The page comes with three tables. Let's forget about the first two for a moment and start with the third.
 The table **Workflow Definitions** is your sceatch board. Here you can start configure the tasks you want the lifecycle plugin to do. It does not have any effect unless you **activate** your workflow. So feel free to look around.
