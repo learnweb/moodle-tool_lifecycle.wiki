@@ -12,5 +12,4 @@ For instance, it helps in getting rid of old and unused courses the right way! W
 
 This documentation is structured as follows:
 * If you are interested, how to install and configure the plugin to use your custom workflow, then read the [[Documentation for Administrators|Documentation-for-Administrators]].
-
 * If you are interested in extending the functionality by developing own subplugin or contributing to the core please be referred to the [[Documentation for Developers|Documentation-for-Developers]].
