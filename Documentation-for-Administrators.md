@@ -6,6 +6,7 @@ A small set of useful subplugins is already contained in the basic installation.
 There are two different kinds of subplugins:
 * Step subplugins go under `admin/tool/lifecycle/step`.
 * Trigger subplugins go under `admin/tool/lifecycle/trigger`.
+
 What those subplugins do is explained later. For the start, it is enough if you just install the main plugin!
 
 # How to start?
