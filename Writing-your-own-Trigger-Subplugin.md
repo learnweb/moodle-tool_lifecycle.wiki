@@ -1,44 +1,24 @@
 For the start, you can also have a look at the implementation of a [Dummy Trigger](https://github.com/learnweb/moodle-lifecycletrigger_dummy). In the following, we outline what you have to do to implement your own functionality into it.
 
-To create a new trigger subplugin, start with creating a subfolder in the folder trigger. Each trigger subplugin needs some files in order to work. There are some features of the API, which are optional. In the following you will find a description of all available features. The minimal requirements for a working step subplugin are:
+To create a new trigger subplugin, start with creating a subfolder in the folder `trigger`. Each trigger subplugin needs some files in order to work. There are some features of the API, which are optional. In the following you will find a description of all available features. The minimal requirements for a working step subplugin are:
 
-* [db files](#db-file)
-   * db/install.php
-   * db/uninstall.php
 * [lang file](#lang-file)
 * [lip.php](#libphp) with the functions:
    * `check_course(...)`
+   * `get_subpluginname()`
 * [version.php](#versionphp)
 
 ## Functionality of a trigger subplugin
 
-A trigger subplugin has the responsibility to check whether a course should be cleaned up. Thus, a trigger plugin can start a cleanup process for a specific course. The relevant function for this purpose is placed within the lib.php and is `check_course(...)`. Besides this function most of the code described below is boiler plate code, necessary to guarantee the proper functioning of the trigger.
+A trigger subplugin has the responsibility to check whether a process should be started for a course. There are two relevant functions for this purpose, which are placed within the lib.php: `check_course(...)` and `get_course_recordset_where(...)`. Besides this function most of the code described below is boiler plate code, necessary to guarantee the proper functioning of the trigger.
 
 ## File structure
 
-### db files ###
-
 In the following code segments `<yourtrigger>` has to be replaced by the name of your subplugin!
 
-Create a file **db/install.php** like:
+### db files ###
 
-    use tool_cleanupcourses\manager\trigger_manager;
-
-    defined('MOODLE_INTERNAL') || die();
-
-    function xmldb_cleanupcoursestrigger_<yourtrigger>_install() {
-        trigger_manager::register('<yourtrigger>');
-    }
-
-Create a file **db/uninstall.php** like:
-
-    use tool_cleanupcourses\manager\trigger_manager;
-
-    defined('MOODLE_INTERNAL') || die();
-
-    function xmldb_cleanupcoursestrigger_<yourtrigger>_uninstall() {
-        trigger_manager::deregister('<yourtrigger>');
-    }
+A subplugin within Moodle can use all files within the `db` folder that you already know from a general plugin. This way, you could create a database schema, create event observers of scheduled tasks. However, through the different manager classes offered by the tool_lifecycle API, an own database table is usually not necessary.
 
 ### lang file ###
 
@@ -48,14 +28,16 @@ Create a file **lang/en/cleanupcoursestrigger_<yourtrigger>.php** containing at 
 
 ### lib.php ###
 
-This file contains the logic of your trigger. It contains a class which extends the **base** interface, specifying the available API functions. The header of this file should look like:
+This file contains the logic of your trigger. It contains a class which extends the **base_automatic** interface, specifying the available API functions. The header of this file should look like:
 
-    namespace tool_cleanupcourses\trigger;
-    use tool_cleanupcourses\response\trigger_response;
+```
+    namespace tool_lifecycle\trigger;
+    use tool_lifecycle\local\response\trigger_response;
     defined('MOODLE_INTERNAL') || die();
     require_once(__DIR__ . '/../lib.php');
 
-    class dummy implements base {
+    class <yourtrigger> implements base_automatic {
+```
 
 Then, the function `check_course($course)` has to be implemented. $course represents the returned object of a `get_course($id)` call. The function can return one of three possible results:
 * `return trigger_response::next()`: This return value tells the core API that the trigger does not want to launch the deprovision process for this course. The API proceeds with asking the next trigger subplugin.
