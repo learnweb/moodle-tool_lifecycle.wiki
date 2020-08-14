@@ -39,10 +39,25 @@ This file contains the logic of your trigger. It contains a class which extends 
     class <yourtrigger> implements base_automatic {
 ```
 
+#### `check_course($course)` ####
+
 Then, the function `check_course($course)` has to be implemented. $course represents the returned object of a `get_course($id)` call. The function can return one of three possible results:
-* `return trigger_response::next()`: This return value tells the core API that the trigger does not want to launch the deprovision process for this course. The API proceeds with asking the next trigger subplugin.
-* `return trigger_response::exclude()`: This return value tells the core API that this course should be excluded from the deprovision process for this course. This is no permanent exclusion. Thus, the trigger plugin is asked every time if this exclusion has changed.
-* `return trigger_response::trigger()`: This return value tells the core API that the deprovision process for this course should be started.
+* `return trigger_response::exclude()`: This return value tells the core API that this course should be excluded from being processed by this and any succeeding workflow. This is no permanent exclusion. Thus, the trigger plugin is asked every time if this exclusion has changed. However, the exclusion is made if any trigger of a workflow returns this response.
+* `return trigger_response::next()`: This return value tells the core API that the trigger does not want to launch a process for this course. The API proceeds for this course with the next workflow.
+* `return trigger_response::trigger()`: This return value tells the core API that a process for this course should be started. However, only if all trigger of a workflow agree upon this response a process is actually started.
+
+#### `get_course_recordset_where($triggerid)` ####
+
+Making complicated queries within the `check_course` function can be very expensive. This is especially costly on large installations, in which a huge portion of the courses will not be triggered. For this purpose the API offers this additional methods, which allows to extend the query that selects the set of relevant courses. This way, the logic is outsourced to the database, which handles it much faster.
+The function can be implemented so that it returns an array tuple. The first part should contain the sql that is appended to the where clause and the second portion contains the set of parameters.
+The following statement selects, for instance, only the site course:
+```
+public function get_course_recordset_where($triggerid) {
+        global $DB;
+        list($insql, $inparam) = $DB->get_in_or_equal(SITEID, SQL_PARAMS_NAMED);
+        return array("{course}.id {$insql}", $inparam);
+    }
+```
 
 ### settings.php ###
 
