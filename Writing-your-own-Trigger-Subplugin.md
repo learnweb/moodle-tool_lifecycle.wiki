@@ -51,6 +51,7 @@ Then, the function `check_course($course)` has to be implemented. $course repres
 Making complicated queries within the `check_course` function can be very expensive. This is especially costly on large installations, in which a huge portion of the courses will not be triggered. For this purpose the API offers this additional methods, which allows to extend the query that selects the set of relevant courses. This way, the logic is outsourced to the database, which handles it much faster.
 The function can be implemented so that it returns an array tuple. The first part should contain the sql that is appended to the where clause and the second portion contains the set of parameters.
 The following statement selects, for instance, only the site course:
+
 ```
 public function get_course_recordset_where($triggerid) {
         global $DB;
@@ -58,6 +59,11 @@ public function get_course_recordset_where($triggerid) {
         return array("{course}.id {$insql}", $inparam);
     }
 ```
+
+#### Additional common subplugin functions ####
+
+There are additional functions that can offer features that trigger and steps have in common:
+[[Common subplugin features|Common-subplugin-features]]
 
 ### settings.php ###
 
@@ -71,6 +77,7 @@ A *settings.php* can be used to define specific settings for the trigger. This f
         get_string('delay', 'cleanupcoursestrigger_startdatedelay'),
         get_string('delay', 'cleanupcoursestrigger_startdatedelay'),`16416000));
 
+For settings that are specific to an instance of a trigger have a look at [[Common subplugin features|Common-subplugin-features]].
 
 ### version.php ###
 
@@ -79,5 +86,5 @@ The *version.php* should contain at least the following values:
     defined('MOODLE_INTERNAL') || die;
 
     $plugin->version  = 2017050901;
-    $plugin->component = 'cleanupcoursestrigger_<yourtrigger>';
+    $plugin->component = 'lifecycletrigger_<yourtrigger>';
 
