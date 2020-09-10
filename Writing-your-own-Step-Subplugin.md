@@ -35,7 +35,7 @@ To offer a central location for all user interactions, each step subplugin is al
 
 ## lang file ##
 
-Create a file **lang/en/cleanupcoursesstep_<yourstep>.php** containing at least:
+Create a file **lang/en/lifecyclestep_<yourstep>.php** containing at least:
 
     $string['pluginname'] = '...';
 
@@ -64,8 +64,8 @@ The view.php always has to be called with the id of the step instance as "stepid
 
 This file contains the logic of your step. It contains a class which extends the **libbase** interface, specifying the available API functions. The header of this file should look like:
 
-    namespace tool_cleanupcourses\step;
-    use tool_cleanupcourses\response\step_response;
+    namespace tool_lifecycle\step;
+    use tool_lifecycle\response\step_response;
     defined('MOODLE_INTERNAL') || die();
     require_once(__DIR__ . '/../lib.php');
 
@@ -124,5 +124,5 @@ The *version.php* should contain at least the following values:
     defined('MOODLE_INTERNAL') || die;
 
     $plugin->version  = 2017050901;
-    $plugin->component = 'cleanupcoursesstep_<yourstep>';
+    $plugin->component = 'lifecyclestep_<yourstep>';
 
