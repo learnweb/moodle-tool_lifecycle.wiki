@@ -1,6 +1,6 @@
 For the start, you can also have a look at the implementation of a [Dummy Step](https://github.com/learnweb/moodle-lifecyclestep_dummy). In the following, we outline what you have to do to implement your own functionality into it.
 
-To create a new step subplugin, start with creating a subfolder in the folder step. Each step subplugin needs some files in order to work. There are some features of the API, which are optional. In the following you will find a description of all available features. The minimal requirements for a working step subplugin are:
+To create a new step subplugin, start with creating a subfolder in the folder `step`. Each step subplugin needs some files in order to work. There are some features of the API, which are optional. In the following you will find a description of all available features. The minimal requirements for a working step subplugin are:
 * [lang file](#lang-file)
 * [lip.php](#libphp) with the functions:
    * [`process_course(...)`](#process_course)
@@ -14,6 +14,7 @@ To create a new step subplugin, start with creating a subfolder in the folder st
 Each step can specify a bunch of actions, which are executed for courses being at this step. Relevant functions for this purpose are placed within the lib.php and are the following:
 * [process_course()](#process_course())
 * [process_waiting_course()](#process_waiting_course)
+* [rollback_course()](#rollback_course())
 * [pre_processing_bulk_operation()](#_processing_bulk_operation)
 * [post_processing_bulk_operation()](#_processing_bulk_operation)
 
@@ -78,6 +79,10 @@ Then, the function `process_course($course)` has to be implemented. $course repr
 ### process_waiting_course() ###
 
 This function is optional, but has to be implemented if `process_course()` returns `step_response::waiting()` in some cases. The function works in the same way as `process_course()`, but it is only called for courses in state `waiting`.
+
+### rollback_course() ###
+
+This function is optional. In theory a process can be aborted and 'rolled back' at any time during its execution. This rollback could for example be triggered during a user interaction. In this case, the `rollback_course` function is called for every already processed step in reverse order. This functionality gives each step plugin the possibility to clean up or revert changes done to the course. An example of this is the `makeinvisible` step plugin, which is able to reset the visibility state of a course in case of a rollback.
 
 ### *_processing_bulk_operation() ###
  If you want to do some work, independent of a specific course, such as bundling emails to users before sending them out you can use the two methods `pre_processing_bulk_operation()` and `post_processing_bulk_operation()`. The first one is called before calling `process_course()` and `process_waiting_course()` for every single course. The second one is called afterwards.
