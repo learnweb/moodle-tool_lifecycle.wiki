@@ -93,6 +93,12 @@ This function is optional. In theory a process can be aborted and 'rolled back' 
 
 This method has to be implemented. It returns the technical name of your step subplugin, which is equivalent to the name of the folder of your subplugin.
 
+
+### Additional common subplugin functions ####
+
+There are additional functions that can offer features that trigger and steps have in common:
+[[Common subplugin features|Common-subplugin-features]]
+
 ### settings.php ###
 
 A *settings.php* can be used to define specific settings for the step. This file is parsed automatically and appended to the *General & Subplugins* administration view. You can use the variable `$settings` to append new settings options or use `$ADMIN->add(...)` to add any other navigation node to the admin settings. An example for a working *settings.php* is:
