@@ -118,5 +118,5 @@ The *version.php* should contain at least the following values:
     defined('MOODLE_INTERNAL') || die;
 
     $plugin->version  = 2017050901;
-    $plugin->component = 'cleanupcoursesstep_<yourtrigger>';
+    $plugin->component = 'cleanupcoursesstep_<yourstep>';
 
