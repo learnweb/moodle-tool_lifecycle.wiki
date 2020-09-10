@@ -18,6 +18,8 @@ Each step can specify a bunch of actions, which are executed for courses being a
 * [pre_processing_bulk_operation()](#_processing_bulk_operation)
 * [post_processing_bulk_operation()](#_processing_bulk_operation)
 
+More detailed descriptions of the functions can be found [below](#libphp).
+
 ## Define Settings ##
 
 Further each step can specify some settings for a step instance. For this functionality three methods are of interest:
