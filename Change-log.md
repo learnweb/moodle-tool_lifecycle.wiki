@@ -1,3 +1,7 @@
+## v3.10-r1 (2020111600)
+* Restructure Delay-SQL-Query to avoid full joins
+* Delete backup files in file area after copying 
+
 ## v3.8-r2 (2019210100)
 * Introduced new config for the backup path of lifecycle backups
 * Throw exception in process_waiting_course if called and not overridden
