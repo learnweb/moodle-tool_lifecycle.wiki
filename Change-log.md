@@ -1,3 +1,9 @@
+## PLANNED RELEASE v3.11-r2
+* Extended exception handling
+    * Added webpage for list of failed processes
+    * Added rollback and proceed as further actions
+  ![Screenshot error table](https://user-images.githubusercontent.com/45795270/144947199-89095991-2b97-4445-b0bf-0abc05d49c16.png)
+
 ## v3.10-r1 (2020111600)
 * Restructure Delay-SQL-Query to avoid full joins
 * Delete backup files in file area after copying 
