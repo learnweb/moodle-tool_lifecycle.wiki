@@ -4,7 +4,7 @@ The following functions can be implemented within the `lib.php` of the subplugin
 
 #### instance_settings() ####
 
-Each subplugin can define its own set of settings. For these, the class `instance_setting` can be used, which is defined using a name and a moodle parameter type. The lifecycle API cares for the storage of the settings values of each subplugin instance. These values can manually be accessed using the [[Settings Manager|Settings-Manager]].
+Each subplugin can define its own set of settings. For these, the class `instance_setting` can be used, which is defined using a name, a moodle parameter type, and a boolean indicating whether the setting should be editable for a running workflow. The lifecycle API cares for the storage of the settings values of each subplugin instance. These values can manually be accessed using the [[Settings Manager|Settings-Manager]].
 
 #### extend_add_instance_form_definition($mform) ####
 In addition to the general definition of the settings the following two functions can be used to extend the forms used for adding and editing a subplugin instance. This function is called when the add/edit instance form of the subplugin is created. Thus, the `$mform` variable can be used to add form elements to the instance form. For instance:
