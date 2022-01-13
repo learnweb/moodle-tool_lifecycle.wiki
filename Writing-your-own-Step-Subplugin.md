@@ -23,11 +23,11 @@ More detailed descriptions of the functions can be found [below](#libphp).
 ## Define Settings ##
 
 Further each step can specify some settings for a step instance. For this functionality three methods are of interest:
-* [instance_settings()](#instance_settings) the return value of the function expects an array of settings for each instance i.e. 
-`array(new instance_setting([[trigger/step]_name], PARAM_[Type], true/false[editable during running workflow])`
+* [instance_settings()](#instance_settings) 
 * [extend_add_instance_form_definition()](#extend_add_instance_form_definition)
 * [extend_add_instance_form_definition_after_data()](#extend_add_instance_form_definition_after_data)
 
+*see [Common Subplugin features](https://github.com/learnweb/moodle-tool_lifecycle/wiki/Common-subplugin-features)*
 ## Interaction with users ##
 
 To offer a central location for all user interactions, each step subplugin is allowed to specify the way of interaction within an optional [interactionlib.php](#interactionlibphp)
