@@ -57,7 +57,7 @@ The view.php always has to be called with the id of the step instance as "stepid
 ### `get_action_tools()` ###
 
 This function allows to define the set of actions, a step subplugin offers. The function has to return an array, which contains one entry for every possible action. Each action is again an array with two entries:
-* 'action' => an action string, which is later passed to `handle_interaction`
+* 'action' => an action string, which is later passed to `handle_interaction` **MUST BE `PARAM_ALPHA` (no underscores etc. just a-z,A-Z)**
 * 'alt' => a string text of the button
 Each action will result in a button within the interaction table displayed to the end user.
 
