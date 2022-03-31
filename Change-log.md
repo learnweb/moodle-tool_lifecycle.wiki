@@ -1,15 +1,17 @@
-## PLANNED RELEASE v3.11-r2
+## Planned release v4.0
+* Give better overview of an active workflow
+
+## v3.11-r2 (2022033100)
 * Extended exception handling
     * Added webpage for list of failed processes
     * Added rollback and proceed as further actions
     * Table includes stack trace and error message
-    * (Admin notifications)
+    * Admin notifications
   ![Screenshot error table](https://user-images.githubusercontent.com/45795270/144947199-89095991-2b97-4445-b0bf-0abc05d49c16.png)
 * Allow steps and triggers to be editable after process activation
     * Subplugins do not need to be updated, default setting is not editable
     * Subplugins define which instance settings are editable by setting a boolean: `new instance_setting([setting], [settingstype], true)` 
     * Subplugins can define a function which is called when a setting changes: `public function on_setting_changed($settingname, $newvalue, $oldvalue)`
-* (Give better overview of an active workflow)
 
 ## v3.10-r1 (2020111600)
 * Restructure Delay-SQL-Query to avoid full joins
