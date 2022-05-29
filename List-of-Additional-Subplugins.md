@@ -10,7 +10,7 @@
 ## Customfield semester trigger
 
 **Link:** 
-[https://github.com/hsh-elc/moodle-lifecycletrigger_customfieldsemester] (https://github.com/hsh-elc/moodle-lifecycletrigger_customfieldsemester) 
+https://github.com/hsh-elc/moodle-lifecycletrigger_customfieldsemester
 
 **Description:** This trigger plugin triggers based on values of a custom course field of type "semester". 
 
