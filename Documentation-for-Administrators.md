@@ -10,20 +10,20 @@ There are two different kinds of subplugins:
 What those subplugins do is explained later. For the start, it is enough if you just install the main plugin!
 
 # Where to start?
-The plugin has mainly administration pages. There are in total six administration pages (or more in case of adming pages provided by subplugins). The most important for the beginning is the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**.
+The plugin has mainly administration pages. There are in total six administration pages (or more in case of admin pages provided by subplugins). The most important for the beginning is the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**.
 ![image](https://user-images.githubusercontent.com/9437254/57633143-581e2380-75a3-11e9-817d-8820a65eb046.png)
 The page comes with three tables. Let's forget about the first two for a moment and start with the third.
 The table **Workflow Definitions** is your sketch board. Here you can start configure the tasks you want the lifecycle plugin to do. It does not have any effect unless you **activate** your workflow. So feel free to look around.
 
-#How to create a workflow?
+# How to create a workflow?
 You have two possibilities to define a workflow. You can add a workflow and start from scratch or you can select a finished workflow definition from here: [[Workflow Definitions|Workflow-definitions]]
-When you want to upload an existing workflow definition, just upload the xml-file you downloaded under **Upload Workflow**
+When you want to upload an existing workflow definition, just upload the xml-file you downloaded under **Upload Workflow**.
 
-But for now, let's start with a new workflow. For that click on 'Add Workflow'.
+But for now, let's start with a new workflow. For that click the button 'Create New Workflow'.
 In the first page, you have to enter a title, which is for your eyes only, and a display title. The latter one will be displayed to the user, if they have to interact with the system in any part of the process. For instance, they could be asked per mail, whether they still need a certain course or whether we can delete it. So while the title could include some version information e.g. _Delete courses - Version 1.0-2019_ the display title could read _yearly course cleanup_.
 This information can be altered later so don't bother to much with the naming right now.
 
-The next step is were the magic happens. ;)
+The next step is where the magic happens. ;)
 Here you can start defining the conditions under which a process is run and what steps should be executed during it.
 
 ## What is the difference between a workflow and a process?
@@ -38,11 +38,11 @@ The next result is `Trigger`. If all configured triggers agree upon this result 
 The last result is `Exclude`. For special courses it might be interesting for you, to exclude them completely from any workflow of the whole lifecycle plugin. If any trigger returns an `Exclude` state for a course, this course will not be processed for this workflow or any later workflow (for this the order of the activated workflows is of relevance). One example is the site course. Since you should in general never start a workflow for your site course, there is a default workflow, which will always exclude the site course from any processing.
 
 ## So how to define steps and triggers?
-In your current view, you have two dropdown at the top. Those contain all steps/triggers you installed in your system. If you select one of those, you will be redirected to a new page, in which you can configure a new instance of the selected subplugin. When you save the instance form, you are redirected back to the configuration page of your workflow, now with a new entry. Steps and triggers can be added this way and they can be deleted and edited. The sort order of the trigger has usually no effect. However, the triggers which are listed on top, will be requested first. So if your specific trigger has some complicated calculations, you might want to reduce the number of courses processed by this trigger by listing other triggers first. 
+In your workflow view (following workflow-creation or editing existing one), you have two drop-downs: "Add new trigger instance" and "Add new step instance". Those contain all steps/triggers you installed in your system. If you select one of those, you will be redirected to a new page, in which you can configure a new instance of the selected subplugin. When you save the instance form, you are redirected back to the configuration page of your workflow, now with a new entry. Steps and triggers can be added this way and they can be deleted and edited. The sort order of the trigger has usually no effect. However, the triggers which are listed on top, will be requested first. So if your specific trigger has some complicated calculations, you might want to reduce the number of courses processed by this trigger by listing other triggers first. 
 
 # I am finished with the workflow definition, what to do next? (The lifecycle of a workflow)
-If you want to activate your workflow you can do that on the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**. There is a button next to your workflow entry, which will activate the workflow. Through that it will probably be moved to the first table. If not have a look at manual workflows below!
-Every workflow, which is listed in the first table, will be regularly called by the cron job.
+If you want to activate your workflow you can do that on the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow drafts**. There is a button _Activate_ next to your workflow entry, which will activate the workflow (if it has a valid configuration). Through that it will probably be moved to _Active workflows_. If not have a look at manual workflows below!
+Every workflow, which is listed at _Active automatic workflows_, will be regularly called by the cron job.
 
 ## What about the order of the workflows?
 Be aware that there can only be one process for a course at the time. This is why for each course, the workflows are requested one by one, whether they want to trigger a process for this course (or whether they want to exclude it completely for all succeeding workflows). This is why the order of the workflows matters. Workflows at the top are called first.
