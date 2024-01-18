@@ -10,7 +10,7 @@ There are two different kinds of subplugins:
 What those subplugins do is explained later. For the start, it is enough if you just install the main plugin!
 
 # Where to start?
-The plugin has mainly administration pages. There are in total six administration pages (or more in case of admin pages provided by subplugins). The most important for the beginning is the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**.
+The plugin has mainly administration pages. There are in total six administration pages (or more in case of admin pages provided by subplugins). The most important for the beginning is the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**. (issue: as of January 2024 there is no "Workflow Settings" in navigation, only _Workflow drafts_, from where you got a button 'Create New Workflow')
 ![image](https://user-images.githubusercontent.com/9437254/57633143-581e2380-75a3-11e9-817d-8820a65eb046.png)
 The page comes with three tables. Let's forget about the first two for a moment and start with the third.
 The table **Workflow Definitions** is your sketch board. Here you can start configure the tasks you want the lifecycle plugin to do. It does not have any effect unless you **activate** your workflow. So feel free to look around.
@@ -55,10 +55,10 @@ All currently running courses can be viewed under  **Site Administration > Plugi
 Active workflows can not be altered in any way. This might completely screw up already running processes. Instead the right way is to disable your workflow, copy it, alter the copy and activate it again. 
 For disabling a workflow you are offered two possibilities (icons under column "Actions"):
 * Disable workflow (processes keep running): This will just prevent any new process to be started. Usually we recommend you to select this alternative!
-* Disable workflow (abort processes. Maybe unsafe!): This terminates (performs a rollback) on all running processes of this workflow, before disabling it. This could irritate your users, for instance if they received a email and navigate to the self-service to respond to the system, but there is no longer a process for this course. However, if you made a mistake in the definition of your workflow and definitely want no process to be executed any further, this is the option to go! :)
+* Disable workflow (abort processes, maybe unsafe!): This terminates (performs a rollback) on all running processes of this workflow, before disabling it. This could irritate your users, for instance if they received a email and navigate to the self-service to respond to the system, but there is no longer a process for this course. However, if you made a mistake in the definition of your workflow and definitely want no process to be executed any further, this is the option to go! :)
 For disabled/deactivated workflows no new process will be started. However, depending on your choice, already running processes will continue running under the old workflow definition.
 
-All deactivated workflows are stored under **Site Administration > Plugins > Admin Tools > Life Cycle > Deactivated Workflows**.
+All deactivated workflows are stored under **Site Administration > Plugins > Admin Tools > Life Cycle > Deactivated Workflows**. (Issue Jan. 2024: Not available by navigation, only by link from _Active Workflows_ or /deactivatedworkflows.php)
 
 Of course, you can also first copy an active workflow and work on a new version before you disable the old one. So if you need a certain task to continue without any break, this will reduce the down time of your task.
 
