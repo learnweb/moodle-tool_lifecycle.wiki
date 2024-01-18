@@ -16,10 +16,13 @@ The page comes with three tables. Let's forget about the first two for a moment 
 The table **Workflow Definitions** is your sketch board. Here you can start configure the tasks you want the lifecycle plugin to do. It does not have any effect unless you **activate** your workflow. So feel free to look around.
 
 # How to create a workflow?
-You have two possibilities to define a workflow. You can add a workflow and start from scratch or you can select a finished workflow definition from here: [[Workflow Definitions|Workflow-definitions]]
-When you want to upload an existing workflow definition, just upload the xml-file you downloaded under **Upload Workflow**.
+You have two possibilities to define a workflow. You can add a new workflow and start from scratch or you can select an existing workflow definition.
 
-But for now, let's start with a new workflow. For that click the button 'Create New Workflow'.
+## Import a workflow by xml-file
+When you want to upload an existing workflow definition, go to _Workflow drafts_ and click the button **Upload workflow**. Then you can upload a xml-file you downloaded from [[Workflow Definitions|Workflow-definitions]] or got from someone else who already uses tool_lifecycle. Note: If the xml-file contains steps or triggers that are not installed at your system, you got errors and the workflow will not work stating "Invalid workflow configuration". 
+
+## Create a new workflow
+But for now, let's start with a new workflow. For that click the button 'Create new workflow'.
 In the first page, you have to enter a title, which is for your eyes only, and a display title. The latter one will be displayed to the user, if they have to interact with the system in any part of the process. For instance, they could be asked per mail, whether they still need a certain course or whether we can delete it. So while the title could include some version information e.g. _Delete courses - Version 1.0-2019_ the display title could read _yearly course cleanup_.
 This information can be altered later so don't bother to much with the naming right now.
 
@@ -63,6 +66,9 @@ All deactivated workflows are stored under **Site Administration > Plugins > Adm
 Of course, you can also first copy an active workflow and work on a new version before you disable the old one. So if you need a certain task to continue without any break, this will reduce the down time of your task.
 
 Hint: To not lose the overview of all your workflow variants, you should add version numbers to the title of your workflows.
+
+## Export workflows
+If you want to reuse (e.g. transfer to another instance) or share an own workflow, go to _Active workflows_ and click the arrow-icon "Backup workflow" to the right of the workflow for which you want to save an xml file. 
 
 # What are manual workflows?
 Manual workflows are tasks, which are not run automatically but are offered as a self-service to your users. To create a manual workflow you have to add a manual trigger to it. A manual trigger defines the capability a user must have in the context of the course in order to be allowed to perform the action of starting a process of this manual workflow for the course. The teacher is able to reach this self-service page through every courses' course administration (**Course Administration > Manage courses**). There teachers see all their courses including the current processing state the courses are in within the running processes. They also have the possibility to interact with the processes, if required (for instance by the email step). Additionally, as mentioned, they can start new processes if you configured manual workflows and if they have the correct capabilities to do so.
