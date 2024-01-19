@@ -10,10 +10,25 @@ There are two different kinds of subplugins:
 What those subplugins do is explained later. For the start, it is enough if you just install the main plugin!
 
 # Where to start?
-The plugin has mainly administration pages. There are in total six administration pages (or more in case of admin pages provided by subplugins). The most important for the beginning is the site **Site Administration > Plugins > Admin Tools > Life Cycle > Workflow Settings**. (issue: as of January 2024 there is no "Workflow Settings" in navigation, only _Workflow drafts_, from where you got a button 'Create New Workflow')
-![image](https://user-images.githubusercontent.com/9437254/57633143-581e2380-75a3-11e9-817d-8820a65eb046.png)
-The page comes with three tables. Let's forget about the first two for a moment and start with the third.
-The table **Workflow Definitions** is your sketch board. Here you can start configure the tasks you want the lifecycle plugin to do. It does not have any effect unless you **activate** your workflow. So feel free to look around.
+
+The plugin has mainly administration pages. There are in total six administration pages (or more in the case of admin pages provided by subplugins). Firstly, the users can set general settings in `General & subplugin` most importantly the time a course is delayed (default half a year).
+
+For a fresh start workflows can **only** be created in the navigation `workflow drafts`. Here at the top buttons exist to create a new workflow, backup from workflows can be uploaded (see Import a workflow by xml-file), or workflows can be duplicated (`Copy workflow from existing`). 
+
+![wf_draft_lifecycle](https://github.com/learnweb/moodle-tool_lifecycle/assets/18289780/c51e4ead-966a-4f55-b2ba-354e1db62bc7)
+
+Whenever workflows are created they are listed as a draft. It is highly recommended to check the workflow multiple times before activating the workflow! The links at the bottom of the page navigate to the list of activated and deactivated workflows.
+
+In the third navigation item, active workflows (workflows that are running on your instance) are listed. Those are grouped in a table listing all automatic workflows that are triggered without a teacher starting the process. Manual workflows (workflows that have at least one manual trigger) can be started by the teacher of a course. 
+
+As the default setting two workflows are active: 1) Exclude delayed courses - which fetches all courses which should not be processed and 2) Exclude side courses - as the site course is used as a starting page (at least for us). The screenshot displays two further workflows which exclude courses without teachers and another one for deleting. 
+ 
+![wf_active_lifecycle](https://github.com/learnweb/moodle-tool_lifecycle/assets/18289780/f1c5f30f-ea55-4913-b845-dc856452f092)
+
+The page has a course search for all courses that are currently triggered or processed by any workflow. Moreover, workflows can still be adjusted depending on the step or trigger, workflows can be deactivated (courses processed are processed until the last step) or aborted (no further steps are taken). 
+
+In the navigation item `Course backups` - backups of courses created **by the backup step** (**not** Moodle core) can be recreated.
+`Delayed courses` shows courses currently delayed and `Error handling` shows courses that failed during a process. 
 
 # How to create a workflow?
 You have two possibilities to define a workflow. You can add a new workflow and start from scratch or you can select an existing workflow definition.
@@ -55,23 +70,25 @@ If a course meets all requirements by the triggers of the workflow, a process wi
 All currently running courses can be viewed under  **Site Administration > Plugins > Admin Tools > Life Cycle > Active Processes**.
 
 ## I need to alter an active workflow. What do I do?
-Active workflows can not be altered in any way. This might completely screw up already running processes. Instead the right way is to disable your workflow, copy it, alter the copy and activate it again. 
+Some steps allow to alter them while workflows are active (e.g. the batch size for creating backups). 
+Otherwise, follow those steps.
+Active workflows can never change order. This might completely screw up already running processes. Instead, the right way is to disable your workflow, copy it, alter the copy, and activate it again. 
 For disabling a workflow you are offered two possibilities (icons under column "Actions"):
-* Disable workflow (processes keep running): This will just prevent any new process to be started. Usually we recommend you to select this alternative!
-* Disable workflow (abort processes, maybe unsafe!): This terminates (performs a rollback) on all running processes of this workflow, before disabling it. This could irritate your users, for instance if they received a email and navigate to the self-service to respond to the system, but there is no longer a process for this course. However, if you made a mistake in the definition of your workflow and definitely want no process to be executed any further, this is the option to go! :)
+* Disable workflow (processes keep running): This will just prevent any new process from being started. Usually, we recommend you select this alternative!
+* Disable workflow (abort processes, maybe unsafe!): This terminates (performs a rollback) on all running processes of this workflow, before disabling it. This could irritate your users, for instance, if they received an email and navigated to the self-service to respond to the system, but there is no longer a process for this course. However, if you made a mistake in the definition of your workflow and definitely want no process to be executed any further, this is the option to go! :)
 For disabled/deactivated workflows no new process will be started. However, depending on your choice, already running processes will continue running under the old workflow definition.
 
-All deactivated workflows are stored under **Site Administration > Plugins > Admin Tools > Life Cycle > Deactivated Workflows**. (Issue Jan. 2024: Not available by navigation, only by link from _Active Workflows_ or /deactivatedworkflows.php)
+Deactivated workflows can only be accessed by clicking the link from _Active Workflows_ or _Workflow Drafts_.
 
-Of course, you can also first copy an active workflow and work on a new version before you disable the old one. So if you need a certain task to continue without any break, this will reduce the down time of your task.
+Of course, you can also copy an active workflow and work on a new version before disabling the old one. So if you need a certain task to continue without any break, this will reduce the downtime of your task.
 
 Hint: To not lose the overview of all your workflow variants, you should add version numbers to the title of your workflows.
 
 ## Export workflows
-If you want to reuse (e.g. transfer to another instance) or share an own workflow, go to _Active workflows_ and click the arrow-icon "Backup workflow" to the right of the workflow for which you want to save an xml file. 
+If you want to reuse (e.g. transfer to another instance) or share your workflow, go to _Active workflows_ and click the arrow icon "Backup workflow" to the right of the workflow for which you want to save an XML file. 
 
 # What are manual workflows?
-Manual workflows are tasks, which are not run automatically but are offered as a self-service to your users. To create a manual workflow you have to add a manual trigger to it. A manual trigger defines the capability a user must have in the context of the course in order to be allowed to perform the action of starting a process of this manual workflow for the course. The teacher is able to reach this self-service page through every courses' course administration (**Course Administration > Manage courses**). There teachers see all their courses including the current processing state the courses are in within the running processes. They also have the possibility to interact with the processes, if required (for instance by the email step). Additionally, as mentioned, they can start new processes if you configured manual workflows and if they have the correct capabilities to do so.
+Manual workflows are tasks, which are not run automatically but are offered as a self-service to your users. To create a manual workflow you have to add a manual trigger to it. A manual trigger defines the capability a user must have in the context of the course to be allowed to perform the action of starting a process of this manual workflow for the course. The teacher can reach this self-service page through every course's course administration (**Course Administration > Manage courses**). There teachers see all their courses including the current processing state the courses are in within the running processes. They also can interact with the processes, if required (for instance by the email step). Additionally, as mentioned, they can start new processes if you configured manual workflows and if they have the correct capabilities to do so.
 
 # Where are the created backups?
-The backups created by the step `createbackup` are not stored in the general backup store or in the moodle files folder but in a separate folder in your moodledata under "lifecycle_backups". This way you could put it on a different server by mounting another drive into this location. Through the moodle administration, you are able to view all created backups on the site **Site Administration > Plugins > Admin Tools > Life Cycle > Course Backups**. There you are also able to directly restore the selected backups.
+The backups created by the step `createbackup` are not stored in the general backup store or in the moodle files folder but in a separate folder in your Moodledata under "lifecycle_backups". This way you could put it on a different server by mounting another drive into this location. Through the Moodle administration, you can view all created backups on the site **Site Administration > Plugins > Admin Tools > Life Cycle > Course Backups**. There you are also able to restore the selected backups directly.
