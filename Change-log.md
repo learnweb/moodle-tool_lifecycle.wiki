@@ -1,5 +1,9 @@
-## Planned release v4.0
-* Give better overview of an active workflow
+## Planned release
+* Bug fix: Show manage courses menu point only if **at least** one manual workflow is activated.
+
+## v4.0
+* TODO - recall changes
+* Give a better overview of an active workflow
 
 ## v3.11-r2 (2022033100)
 * Extended exception handling
