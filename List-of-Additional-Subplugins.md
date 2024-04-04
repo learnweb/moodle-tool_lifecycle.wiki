@@ -16,6 +16,13 @@ https://github.com/moodle-an-hochschulen/moodle-lifecycletrigger_customfieldseme
 
 **Maintainer:** Moodle an Hochschulen e.V.
 
+## Semindependent
+**Link:** https://github.com/learnweb/moodle-lifecycletrigger_semindependent
+
+**Description:** The plugin can be used to exclude very old courses (that are considered semesterindependent). The basic setting at our institution is, that courses with a start date before 1.1.2000 are considered semester independent.
+
+**Maintainer:** University of Münster
+
 # Steps
 
 ## Move to category
@@ -36,12 +43,5 @@ https://github.com/moodle-an-hochschulen/moodle-lifecycletrigger_customfieldseme
 **Link:** https://github.com/learnweb/moodle-lifecyclestep_adminapprove
 
 **Description:** This plugin adds a step that lets the admin decide manually, whether a course should be proceeded or rolled back.
-
-**Maintainer:** University of Münster
-
-## Semindependent
-**Link:** https://github.com/learnweb/moodle-lifecycletrigger_semindependent
-
-**Description:** The plugin can be used to exclude very old courses (that are considered semesterindependent). The basic setting at our institution is, that courses with a start date before 1.1.2000 are considered semester independent.
 
 **Maintainer:** University of Münster
