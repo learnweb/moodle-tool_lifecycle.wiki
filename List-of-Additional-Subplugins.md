@@ -42,6 +42,14 @@ https://github.com/moodle-an-hochschulen/moodle-lifecycletrigger_customfieldseme
 ## Admin approve
 **Link:** https://github.com/learnweb/moodle-lifecyclestep_adminapprove
 
-**Description:** This plugin adds a step that lets the admin decide manually, whether a course should be proceeded or rolled back.
+**Description:** This plugin adds a step that lets the admin decide manually whether a course should be proceeded or rolled back.
 
 **Maintainer:** University of Münster
+
+## PushBackupTask
+
+**Link:** https://github.com/rzhtwberlin/moodle-lifecyclestep_pushbackuptask
+
+**Description:** It is very similar to the Backupstep but executes ad-hoc tasks instead of scheduled tasks.  That allows the backup processes to run in parallel when cron configured accordingly.
+
+**Maintainer:** Rechenzentrum HTW Berlin 
