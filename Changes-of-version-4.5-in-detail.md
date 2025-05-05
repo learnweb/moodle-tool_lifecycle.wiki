@@ -36,6 +36,8 @@ Now the figures for delayed or already used in other processes courses are shown
 
 If the list of courses in workflow overview is longer than a page (> 20 entries) a search field is shown. Here you can filter the list by course name or course id.
 
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_search_for_courses.png" width="70%" height="70%" alt="Filter list of courses by course name or course ID">
+
 ## Workflowoverview: display the list of triggered (or excluded) triggers of a single trigger
 
 Now you can also call a list of courses included or excluded by a trigger. You see the amount of triggered/excluded courses for the trigger and - if there are any - the amount of courses that will not be triggered because they are already in the process of this workflow. The list shows only the courses that would be triggered/excluded new when the trigger selection run would be started now.
@@ -59,8 +61,9 @@ If a trigger has the option to "exclude" and the option of the instance is check
 
 If you create a new workflow you have to add a course selection trigger at first.
 
-_Notice: To promote a draft workflow to an active workflow the draft needs to have at least one trigger and one step._
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_new_workflow.png" width="70%" height="70%" alt="Creating a new workflow: Add a course selection trigger at first">
+
+_Notice: To promote a draft workflow to an active workflow the draft needs to have at least one trigger and one step._
 
 ## Allow steps to run when course no longer exists (#222) (#223)
 
