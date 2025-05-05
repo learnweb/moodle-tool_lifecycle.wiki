@@ -12,11 +12,48 @@ To be able to jump from one lifecycle page to another instantly tabs have been i
 
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_tabs.png" width="70%" height="70%" alt="Tabs to navigate">
 
-## Workflowoverview draft workflow: Introduce "Activate"-button
+## "Show Details" activated/deactivated in the workflow overview
 
-If you are in the workflowoverview page of a workflow draft and you have fullfilled the criterias for activating the workflow you can do it here at the spot now. Just click the new "Activate" button. Notice: You have to add a trigger AND at least one step to get the activate button.
+To see the countings for the actual workflow in the overview screen you have to click "the eye". Then the detailed figures are shown for this workflow as long you don't deactivate the detail view by clicking the eye again or by activating the detail view mode for another workflow. This setting lasts for the lifetime of the current session.
 
-<img src="http://v2202406227872275308.bestsrv.de/images/lc_draft_activate_button" width="70%" height="70%" alt="Activate button in draft view">
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_showdetails.png" width="70%" height="70%" alt="Show details of actual workflow">
+
+## Workflow overview draft workflow: Introduce "Activate"-button
+
+If you are in the workflow overview page of a draft workflow and you have fullfilled the criterias for activating the workflow you can do it here right at the spot. Just click the new "Activate" button. _Notice: You have to add a trigger AND at least one step to get the activate button._
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_draft_activate_button.png" width="70%" height="70%" alt="Activate button in draft view">
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_only_with_step_activate.png" width="70%" height="70%" alt="Activating only with trigger and step">
+
+## Workflowoverview: display the amounts of triggered, excluded, already used and delayed courses and the corresponding course lists
+
+Now the figures for delayed or already used in other processes courses are shown in the totals of the course selection triggers section (if you are in "Show details mode"). If you click at these figures you can see the list of the corresponding courses.
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_triggered_by_selection_total.png" width="70%" height="70%" alt="Activate button in draft view">
+
+## Search function in course list
+
+If the list of courses in workflow overview is longer than a page (> 20 entries) a search field is shown. Here you can filter the list by course name or course id.
+
+## Workflowoverview: display the list of triggered (or excluded) triggers of a single trigger
+
+Now you can also call a list of courses included or excluded by a trigger. You see the amount of triggered/excluded courses for the trigger and - if there are any - the amount of courses that will not be triggered because they are already in the process of this workflow. The list shows only the courses that would be triggered/excluded new when the trigger selection run would be started now.
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_list_of_triggered_by_trigger_courses.png" width="70%" height="70%" alt="List of triggered or excluded courses of a trigger show only courses that would be added to the workflow">
+
+## New: Two section of triggers in workflow overview
+
+Now there are two sections of triggers: 
+
+1) Course selection triggers - They select or exclude courses by certain criterias.
+2) Course selection run triggers - They show when the (next) course selection run would take place (and when the last run has taken place). Here you see triggers who control the date when course selection runs take place. If there are any, otherwise the next run of the lifecycle scheduled task will be shown.
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_course_selection_run_trigger.png" width="70%" height="70%" alt="New section with course selection run triggers">
+
+## Workflow overview page: Triggers with activated option "exclude" show courses as "excluded"
+
+If a trigger has the option to "exclude" and the option of the instance is checked the courses triggered by this trigger are shown as "excluded".
 
 ## Allow steps to run when course no longer exists (#222) (#223)
 
@@ -55,7 +92,7 @@ This bug is now fixed thanks to Melanie Treitlinger.
 In the notification emails courses in course listings are now separated by line breaks.
 
 
-## Workflowoverview: display delayed courses; courses lists also for triggers; search function in course lists
+
 ## Delayed courses page: confirmation needed when deleting all delays
 ## Workflowoverview: Display number and list of courses which are part of a process already
 ## Workflowoverview: search field for course lists only in case of paging
