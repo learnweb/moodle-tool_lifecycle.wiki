@@ -7,17 +7,53 @@ While working at these changes some more ideas to improve the tool came to my mi
 We have also a thread at the "Moodle an Hochschulen"-Forum: [TBD](https://moodle.hu-berlin.de/course/view.php?id=37191)
 
 ## Add validation for step form (#226)
+
+For step creators or maintainers it is now possible to add validation scripts to the step instance creation form.
+
 ## Allow steps to run when course no longer exists (#222) (#223)
+
+Even if a course which is due to be processed by a step has been deleted in the meantime the step is able to continue to work on the other courses instead of throwing an error.
+
 ## Add checkbox "only once a day" to admin setting for trigger specificdate (#221)
+
+Now there is an option to run a course selection run only once a day triggered by the specific date trigger and not the whole day (at every cron job cycle).
+
 ## In case the action column is empty display a string (#217)
+
+Empty columns in course listings are filled with information strings. Also in the workflowdetails view there should be at least a "-".
+
 ## Store log data of sending emails in database (#218)
+
+By activating an admin setting you can force to store data from the user notification emails sent by the email step to the database. User ID, course ID and timestamp are stored.
+
 ## Email: add ##shortcourses## placeholder (#215)
+
+To be able to use short course names in the notification emails a new placeholder has been introduced.
+
 ## Show category of specified level in interaction tables (#216)
+
+By means of two new admin settings it is possible to define the course category level that is shown in the interaction table.
+
 ## Use field courseid for logging events (#203)
+
+Now the course IDs are written in the lifecycle events whenever it makes sense.
+
 ## Fix error when otherindex does not exist (#192)
+
+This bug is now fixed thanks to Melanie Treitlinger.
+
 ## Email: Clear separation in courses-list (#231)
+
+In the notification emails courses in course listings are now separated by line breaks.
+
 ## Administration subpages organized by tabs (#237)
+
+To be able to jump from one lifecycle page to another instantly tabs have been introduced. Every main function page is now callable with a tab link from any other page.
+
 ## Workflowoverview draft workflow: Introduce "Activate"-button
+
+If you are in the workflowoverview page of a workflow draft and you have fullfilled the criterias for activating the workflow you can do it here at the spot now. Just click the new "Activate" button.
+
 ## Workflowoverview: display delayed courses; courses lists also for triggers; search function in course lists
 ## Delayed courses page: confirmation needed when deleting all delays
 ## Workflowoverview: Display number and list of courses which are part of a process already
