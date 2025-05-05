@@ -6,9 +6,15 @@ While working at these changes some more ideas to improve the tool came to my mi
 
 We have also a thread at the "Moodle an Hochschulen"-Forum: [TBD](https://moodle.hu-berlin.de/course/view.php?id=37191)
 
-## Add validation for step form (#226)
+## Administration subpages organized by tabs (#237)
 
-For step creators or maintainers it is now possible to add validation scripts to the step instance creation form.
+To be able to jump from one lifecycle page to another instantly tabs have been introduced. Every main function page is now callable with a tab link from any other page.
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_tabs.png" width="50%" height="50%" alt="Tabs to navigate">
+
+## Workflowoverview draft workflow: Introduce "Activate"-button
+
+If you are in the workflowoverview page of a workflow draft and you have fullfilled the criterias for activating the workflow you can do it here at the spot now. Just click the new "Activate" button. Notice: You have to add a trigger AND at least one step to get the activate button.
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_draft_activate_button" width="50%" height="50%" alt="Activate button in draft view">
 
 ## Allow steps to run when course no longer exists (#222) (#223)
 
@@ -46,13 +52,6 @@ This bug is now fixed thanks to Melanie Treitlinger.
 
 In the notification emails courses in course listings are now separated by line breaks.
 
-## Administration subpages organized by tabs (#237)
-
-To be able to jump from one lifecycle page to another instantly tabs have been introduced. Every main function page is now callable with a tab link from any other page.
-
-## Workflowoverview draft workflow: Introduce "Activate"-button
-
-If you are in the workflowoverview page of a workflow draft and you have fullfilled the criterias for activating the workflow you can do it here at the spot now. Just click the new "Activate" button.
 
 ## Workflowoverview: display delayed courses; courses lists also for triggers; search function in course lists
 ## Delayed courses page: confirmation needed when deleting all delays
