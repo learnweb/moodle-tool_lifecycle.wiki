@@ -9,12 +9,14 @@ We have also a thread at the "Moodle an Hochschulen"-Forum: [TBD](https://moodle
 ## Administration subpages organized by tabs (#237)
 
 To be able to jump from one lifecycle page to another instantly tabs have been introduced. Every main function page is now callable with a tab link from any other page.
-<img src="http://v2202406227872275308.bestsrv.de/images/lc_tabs.png" width="50%" height="50%" alt="Tabs to navigate">
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_tabs.png" width="70%" height="70%" alt="Tabs to navigate">
 
 ## Workflowoverview draft workflow: Introduce "Activate"-button
 
 If you are in the workflowoverview page of a workflow draft and you have fullfilled the criterias for activating the workflow you can do it here at the spot now. Just click the new "Activate" button. Notice: You have to add a trigger AND at least one step to get the activate button.
-<img src="http://v2202406227872275308.bestsrv.de/images/lc_draft_activate_button" width="50%" height="50%" alt="Activate button in draft view">
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_draft_activate_button" width="70%" height="70%" alt="Activate button in draft view">
 
 ## Allow steps to run when course no longer exists (#222) (#223)
 
