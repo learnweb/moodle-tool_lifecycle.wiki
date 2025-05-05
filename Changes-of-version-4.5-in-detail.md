@@ -46,6 +46,12 @@ Now you can also call a list of courses included or excluded by a trigger. You s
 
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_list_of_triggered_by_trigger_courses.png" width="70%" height="70%" alt="List of triggered or excluded courses of a trigger show only courses that would be added to the workflow">
 
+### Now you can add single courses to workflow process
+
+If you open the list of courses "triggered in total" by the course selection triggers you will find a button to add each single course to the workflow step. I dont know if this is a good idea but let's give it a try.
+
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_promote_single_course.png" width="70%" height="70%" alt="Add single course to workflow process">
+
 ### New: Two sections of triggers in workflow overview
 
 Now there are two sections of triggers: 
@@ -109,11 +115,11 @@ If you wish to delete all delays at once you have to confirm that in an modal co
 
 ## The steps **adminapprove** and **makeinvisible** are now part of the main lifecycle plugin
 
-_Notice: A list of installed triggers and steps including short descriptions what they do can be seen in the settings page of the lifecycle plugin (tag "general")._
+_Notice: A list of installed triggers and steps including short descriptions what they do can be seen in the settings page of the lifecycle plugin (tab "general")._
 
-## The triggers **byrole** and **semindependent** are also part of the lifecycle plugin now
+## The triggers **byrole**, **customfielddelay** and **semindependent** are also part of the lifecycle plugin now
 
-_Notice: A list of installed triggers and steps including short descriptions what they do can be seen in the settings page of the lifecycle plugin (tag "general")._
+_Notice: A list of installed triggers and steps including short descriptions what they do can be seen in the settings page of the lifecycle plugin (tab "general")._
 
 ## Replace triggers sitecourse and delayedcourses by workflow instance options
 
@@ -123,12 +129,11 @@ The pseudo workflows for these triggers are not necessary anymore. Instead you c
 
 You can customize the name of the tabs and the title of the tabs separately. The title is shown as tooltip.
 
-## Improve performance of get_count_of_courses_to_trigger_for_workflow
-## Improve performance of processor
-## Workflowoverview: separate course selection and course selection run triggers
+## Improve performance of workflow overview page
+
+The performance when loading the workflow overview page has been improved. Still the trigger "by_role" is a little bit slow. Maybe we can improve it for the next version.
+
 ## Prepare for not included trigger customfieldsemester
-## Exclude processed courses from trigger counting
-## After workflow creation you have to add course selection trigger at first
-## At least one trigger and one step necessary for activating a workflow
-## Add customfielddelay trigger
-## Workflowoverview: Added possibility to select single courses for process
+
+There should be no problem to use the trigger customfieldsemester with this new version of the lifecycle plugin. Please let me know if you run in troubles, though.
+
