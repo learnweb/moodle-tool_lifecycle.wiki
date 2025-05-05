@@ -54,7 +54,7 @@ If you open the list of courses "triggered in total" you will find a button to a
 Now there are two sections of triggers: 
 
 1) Course selection triggers - They select or exclude courses by certain criterias.
-2) Course selection run triggers - They show when the (next) course selection run would take place (and when the last run has taken place). Here you see triggers who control the date when course selection runs take place. If there are any, otherwise the next run of the lifecycle scheduled task will be shown.
+2) Course selection run triggers - They show when the (next) course selection run would take place (and when the last run has taken place). Here you see triggers who control the date when course selection runs take place. If there are no triggers of that kind the scheduled next run of the lifecycle scheduled task will be shown.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_course_selection_run_trigger.png" width="70%" height="70%" alt="New section with course selection run triggers">
 
