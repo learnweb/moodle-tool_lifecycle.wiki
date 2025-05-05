@@ -4,7 +4,6 @@ There are many changes to the plugin in version 4.5, most of them at the surface
 
 While working at these changes some more ideas to improve the tool came to my mind and I have already a wishlist for the next release in mind. If you have some new ideas too please create an issue here or contact me via email.
 
-We have also a thread at the "Moodle an Hochschulen"-Forum: [TBD](https://moodle.hu-berlin.de/course/view.php?id=37191)
 
 ## Administration subpages organized by tabs (#237)
 
@@ -42,13 +41,13 @@ If the list of courses in workflow overview is longer than a page (> 20 entries)
 
 ### Display the list of triggered (or excluded) triggers of a single trigger
 
-Now you can also call a list of courses included or excluded by a trigger. You see the amount of triggered/excluded courses for the trigger and - if there are any - the amount of courses that will not be triggered because they are already in the process of this workflow. The list shows only the courses that would be triggered/excluded new when the trigger selection run would be started now.
+Now you can also call a list of courses included or excluded by a trigger. You see the amount of triggered/excluded courses for the trigger and - if there are any - the amount of courses that will not be triggered because they are already in the process of this workflow. The list shows only the courses that would be triggered/excluded newly when the trigger selection would start right now.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_list_of_triggered_by_trigger_courses.png" width="70%" height="70%" alt="List of triggered or excluded courses of a trigger show only courses that would be added to the workflow">
 
 ### Now you can add single courses to workflow process
 
-If you open the list of courses "triggered in total" by the course selection triggers you will find a button to add each single course to the workflow step. I dont know if this is a good idea but let's give it a try.
+If you open the list of courses "triggered in total" you will find a button to add each single course to the workflow step. I dont know if this is a good idea but let's give it a try.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_promote_single_course.png" width="70%" height="70%" alt="Add single course to workflow process">
 
