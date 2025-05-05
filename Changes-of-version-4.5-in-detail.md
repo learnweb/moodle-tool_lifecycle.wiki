@@ -2,8 +2,6 @@
 
 There are many changes to the plugin in version 4.5, most of them at the surface. If you have questions I hope you will find the answer here. If not just send me an email to: [thomas.niedermaier@uni-muenster.de](mailto:thomas.niedermaier@uni-muenster.de).
 
-While working at these changes some more ideas to improve the tool came to my mind and I have already a wishlist for the next release in mind. If you have some new ideas too please create an issue here or contact me via email.
-
 
 ## Administration subpages organized by tabs (#237)
 
