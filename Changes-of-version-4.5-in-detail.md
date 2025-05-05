@@ -103,15 +103,26 @@ This bug is now fixed thanks to Melanie Treitlinger.
 
 In the notification emails courses in course listings are now separated by line breaks.
 
-
-
 ## Delayed courses page: confirmation needed when deleting all delays
-## Workflowoverview: Display number and list of courses which are part of a process already
-## Workflowoverview: search field for course lists only in case of paging
-## The step adminapprove is now a fixed part of the lifecycle plugin
-## Add triggers byrole and semindependent and step makeinvisible
+
+If you wish to delete all delays at once you have to confirm that in an modal confirmation window now.
+
+## The steps **adminapprove** and **makeinvisible** are now part of the main lifecycle plugin
+
+_Notice: A list of installed triggers and steps including short descriptions what they do can be seen in the settings page of the lifecycle plugin (tag "general")._
+
+## The triggers **byrole** and **semindependent** are also part of the lifecycle plugin now
+
+_Notice: A list of installed triggers and steps including short descriptions what they do can be seen in the settings page of the lifecycle plugin (tag "general")._
+
 ## Replace triggers sitecourse and delayedcourses by workflow instance options
+
+The pseudo workflows for these triggers are not necessary anymore. Instead you can include the site course or the delayed courses by activating corresponding options in the workflow instance settings. So the two pseudo workflows are deprecated and made deletable and they will be removed by version 5.0 of the lifecycle plugin.
+
 ## Shorter tab texts and introduce tab titles
+
+You can customize the name of the tabs and the title of the tabs separately. The title is shown as tooltip.
+
 ## Improve performance of get_count_of_courses_to_trigger_for_workflow
 ## Improve performance of processor
 ## Workflowoverview: separate course selection and course selection run triggers
