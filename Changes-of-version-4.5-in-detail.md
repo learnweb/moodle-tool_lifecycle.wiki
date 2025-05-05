@@ -42,7 +42,7 @@ Now you can also call a list of courses included or excluded by a trigger. You s
 
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_list_of_triggered_by_trigger_courses.png" width="70%" height="70%" alt="List of triggered or excluded courses of a trigger show only courses that would be added to the workflow">
 
-## New: Two section of triggers in workflow overview
+## New: Two sections of triggers in workflow overview
 
 Now there are two sections of triggers: 
 
@@ -54,6 +54,13 @@ Now there are two sections of triggers:
 ## Workflow overview page: Triggers with activated option "exclude" show courses as "excluded"
 
 If a trigger has the option to "exclude" and the option of the instance is checked the courses triggered by this trigger are shown as "excluded".
+
+## New Workflow: Select course selection trigger at first
+
+If you create a new workflow you have to add a course selection trigger at first.
+
+_Notice: To promote a draft workflow to an active workflow the draft needs to have at least one trigger and one step._
+<img src="http://v2202406227872275308.bestsrv.de/images/lc_new_workflow.png" width="70%" height="70%" alt="Creating a new workflow: Add a course selection trigger at first">
 
 ## Allow steps to run when course no longer exists (#222) (#223)
 
