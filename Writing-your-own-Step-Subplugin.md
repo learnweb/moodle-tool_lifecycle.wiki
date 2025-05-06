@@ -38,6 +38,7 @@ To offer a central location for all user interactions, each step subplugin is al
 
 Create a file **lang/en/lifecyclestep_<yourstep>.php** containing at least:
 
+    $string['plugindescription'] = '...';
     $string['pluginname'] = '...';
 
 ## interactionlib.php ##
