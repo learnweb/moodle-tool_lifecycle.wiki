@@ -24,6 +24,7 @@ A subplugin within Moodle can use all files within the `db` folder that you alre
 
 Create a file **lang/en/cleanupcoursestrigger_<yourtrigger>.php** containing at least:
 
+    $string['plugindescription'] = '...';
     $string['pluginname'] = '...';
 
 ### lib.php ###
