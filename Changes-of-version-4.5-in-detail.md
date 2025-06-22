@@ -15,7 +15,7 @@ To be able to jump from one lifecycle page to another instantly tabs have been i
 
 To see the countings for the actual workflow in the overview screen you have to click "the eye". Then the detailed figures are shown for this workflow as long you don't deactivate the detail view by clicking the eye again or by activating the detail view mode for another workflow. This setting lasts for the lifetime of the current session.
 
-<img src="http://v2202406227872275308.bestsrv.de/images/lc_showdetails.png" width="70%" height="70%" alt="Show details of actual workflow">
+<img src="http://v2202406227872275308.bestsrv.de/images/ViewWorkflowCounts.png" width="70%" height="70%" alt="Show details of actual workflow">
 
 ### Workflow draft: Introduce "Activate"-button
 
@@ -37,7 +37,7 @@ If the list of courses in workflow overview is longer than a page (> 20 entries)
 
 <img src="http://v2202406227872275308.bestsrv.de/images/lc_search_for_courses.png" width="70%" height="70%" alt="Filter list of courses by course name or course ID">
 
-### Display the list of triggered (or excluded) triggers of a single trigger
+### Display the list of triggered (or excluded) courses of a single trigger
 
 Now you can also call a list of courses included or excluded by a trigger. You see the amount of triggered/excluded courses for the trigger and - if there are any - the amount of courses that will not be triggered because they are already in the process of this workflow. The list shows only the courses that would be triggered/excluded newly when the trigger selection would start right now.
 
