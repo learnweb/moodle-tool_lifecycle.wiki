@@ -1,82 +1,42 @@
 ### Installed Triggers
 
-**Trigger courses by roles missing**
+* **By roles** - Triggers if a specified role is misssing in a course for a certain timespan.
 
-_Triggers if a specified role is misssing in a course for a certain timespan._
+* **Categories** - Selects all courses of a course category.
 
-**Categories trigger**
+* **Customfield date delay** - Triggers if the value of a specifiable datetype customfield is after a point in the future.
 
-_Selects all courses of a course category._
+* **Customfield semester** - Trigger courses by the course custom field 'semester'
 
-**Customfield date delay trigger**
+* **Exclude delayed** - Exludes all courses which were delayed by user interaction. _Depracated. Will be removed with version 5.0._
 
-_Triggers if the value of a specifiable datetype customfield is after a point in the future._
+* **Exclude site course** - Excludes the site course from this workflow. _Depracated. Will be removed with version 5.0._
 
-**Customfield semester trigger**
+* **Last access** - Triggers when a specifiable period after the last access of course is over.
 
-_Trigger courses by the course custom field 'semester'_
+* **Manual trigger** - Entitles authorized not-admins to initiate this workflow.
 
-**Exclude delayed courses trigger**
+* **Semester independent trigger** - Include or exclude courses that have no start date.
 
-_Exludes all courses which were delayed by user interaction._
-Depracated. Will be removed with version 5.0.
+* **Specific date** - Defines time slots at which this workflow should run.
 
-**Last access trigger**
-
-_Triggers when a specifiable period after the last access of course is over._
-
-**Manual trigger**
-
-_Entitles authorized not-admins to initiate this workflow._
-
-**Semester independent trigger**
-
-_Include or exclude courses that have no start date._
-
-**Exclude site course trigger**
-
-_Excludes the site course from this workflow._
-Depracated. Will be removed with version 5.0.
-
-**Specific date trigger**
-
-_Defines time slots at which this workflow should run._
-
-**Start date delay trigger**
-
-_Defines the time that has to pass after the course start date has been reached before this workflow starts._
+* **Start date delay** - Defines the time that has to pass after the course start date has been reached before this workflow starts.
 
 ### Installed Steps
 
-**Admin approve step**
+* **Admin approve** - Demands an approval of any sysadmin before coninuing the workflow.
 
-_Demands an approval of any sysadmin before coninuing the workflow._
+* **Create Adhoc Backup** - Enforces the backup of scheduled courses immediately by using adhoc tasks.
 
-**Create backup step**
+* **Create backup** - Initiates a backup of the triggered courses.
 
-_Initiates a backup of the triggered courses._
+* **Delete course** - Initiates the deletion of the triggered courses.
 
-**Create Backup Adhoc Step**
+* **Duplicate course** - Duplicates each triggered course.
 
-_Enforces the backup of scheduled courses immediately by using adhoc tasks._
+* **Email step** - Informs course executives of the upcoming deletion of a triggered course.
 
-**Delete course step**
+* **Make Course Invisible** - Hides a course for participants.
 
-_Initiates the deletion of the triggered courses._
-
-**Duplicate step**
-
-_Duplicates each triggered course._
-
-**Email step**
-
-_Informs course executives of the upcoming deletion of a triggered course._
-
-**Make Course Invisible Step**
-
-_Hides a course for participants._
-
-**Move Category Step**
-
-_Moves all triggered courses to a defined course category._
+* **Move Category** - Moves all triggered courses to a defined course category.
 
