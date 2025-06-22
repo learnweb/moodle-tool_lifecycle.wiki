@@ -22,6 +22,10 @@
 
 * **Start date delay** - Defines the time that has to pass after the course start date has been reached before this workflow starts.
 
+
+***
+
+
 ### Installed Steps
 
 * **Admin approve** - Demands an approval of any sysadmin before coninuing the workflow.
