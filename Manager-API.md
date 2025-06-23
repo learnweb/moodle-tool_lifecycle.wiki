@@ -9,6 +9,6 @@ The following manager classes are supposed to be used by subplugins:
 * [Process Data Manager](https://github.com/learnweb/moodle-tool_lifecycle/blob/main/classes/local/manager/process_data_manager.php): Management of process data. This can be arbitrary data that a subplugin wants to store in the context of a process.
 * [Process Manager](https://github.com/learnweb/moodle-tool_lifecycle/blob/main/classes/local/manager/process_manager.php): Querying the state of a process
 * [Settings Manager](https://github.com/learnweb/moodle-tool_lifecycle/blob/main/classes/local/manager/settings_manager.php): Querying the settings of a subplugin instance
-* [Step Manager](https://github.com/learnweb/moodle-tool_lifecycle/blob/main/classes/local/manager/step_manager.php): Retrieving the step object.
+* [Step Manager](https://github.com/learnweb/moodle-tool_lifecycle/blob/main/classes/local/manager/step_manager.php): Retrieving the step object
 * [Trigger Manager](https://github.com/learnweb/moodle-tool_lifecycle/blob/main/classes/local/manager/trigger_manager.php): Retrieving the trigger object
 * [Workflow Manager](https://github.com/learnweb/moodle-tool_lifecycle/blob/main/classes/local/manager/workflow_manager.php): Manager for Life Cycle Workflows
