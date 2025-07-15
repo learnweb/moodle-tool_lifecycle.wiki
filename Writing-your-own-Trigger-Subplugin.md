@@ -4,7 +4,7 @@ To create a new trigger subplugin, start with creating a subfolder in the folder
 
 * [lang file](#lang-file)
 * [lip.php](#libphp) with the functions:
-   * `check_course(...)`
+   * `check_course(null, null)`
    * `get_subpluginname()`
 * [version.php](#versionphp)
 
@@ -40,9 +40,9 @@ This file contains the logic of your trigger. It contains a class which extends 
     class <yourtrigger> implements base_automatic {
 ```
 
-#### `check_course($course)` ####
+#### `check_course(null, null)` ####
 
-Then, the function `check_course($course)` has to be implemented. $course represents the returned object of a `get_course($id)` call. The function can return one of three possible results:
+Then, the function `check_course(null, null)` has to be implemented.
 * `return trigger_response::exclude()`: This return value tells the core API that this course should be excluded from being processed by this and any succeeding workflow. This is no permanent exclusion. Thus, the trigger plugin is asked every time if this exclusion has changed. However, the exclusion is made if any trigger of a workflow returns this response.
 * `return trigger_response::next()`: This return value tells the core API that the trigger does not want to launch a process for this course. The API proceeds for this course with the next workflow.
 * `return trigger_response::trigger()`: This return value tells the core API that a process for this course should be started. However, only if all trigger of a workflow agree upon this response a process is actually started.
