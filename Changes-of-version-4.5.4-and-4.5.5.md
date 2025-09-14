@@ -7,14 +7,25 @@
 Now it's possible to define for every workflow step another step from which the process in case of a rollback delay run off shall start the process for the course again.
 
 ### Introduce new lib function check_course_code to force using function check_course for every course candidate (issue #243)
+If you want to add your own trigger selection code for a trigger to be processed on every single course you insert your selection code in function check_course() of the trigger and return "true" in trigger function check_course_code().
+
 ### New lib function multiple_use() makes a trigger type choosable for a single workflow n-times
-### EXPERIMENTAL: Trigger selection sql - conjunction(AND) and disjunction(OR) now possible (workflow option)
+Now it is possible to use a trigger more than once per workflow. If the lib function multiple_use() of a trigger returns true the trigger can be added to the course selection of the workflow n times. For the category trigger this is now the default.
+
+### EXPERIMENTAL: Trigger selection sql - conjunction(AND) and disjunction(OR) now possible (as a workflow option)
+For every workflow you can now define whether the triggers for course selections will be combined with a conjunction (AND) or disjunction(OR). This new feature is not thouroughly tested, so be careful if you use it and tell us about your experiences in the issues section!
+
 ### Display trigger counting partial as tooltip; show courses already part of the workflow process or the process errors
+To reduce the abundant information about the course selection in workflow overview some informations are shifted to the tooltips of the trigger and the information, how many courses are already part of the process is shifted to the workflow panel.
+
 ### Provide possibility to delete invalid/outdated process error entries
+Now it is possible to delete process errors which are outdated or invalid in the process errors table.
+
 ### Workflowoverview: place new link to run lifecycle task in timetrigger row
-### Lifecycle Task: trace course processing as well, Trigger categories: improve cat listing in frozen edit form
+Especially for debugging reasons it is now possible to start the lifecycle task (which is usually scheduled) via a link in the timetrigger panel of the workflow overview. The job now writes a line for every course which is processed as well.
 
 
+### Trigger categories: improve cat listing in frozen edit form
 ### Workflowoverview Course selection: show run-link only when workflow is active
 ### Display error time in errors table
 ### Fix missing course error when aborting processes after course deletion
