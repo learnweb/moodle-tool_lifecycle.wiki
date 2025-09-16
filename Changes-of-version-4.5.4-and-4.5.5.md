@@ -12,7 +12,7 @@ Now it's possible to define for every workflow step another step from which the 
 
 ### Introduce new lib function check_course_code to force using function check_course for every course candidate (issue #243)
 
-If you want to add your own trigger selection code for a trigger to be processed on every single course you insert your selection code in function check_course() of the trigger and return "true" in trigger function check_course_code().
+If you want to add your own trigger selection code for a trigger to be processed on every single course you insert your selection code in function check_course() of the trigger and return "true" in trigger function check_course_code(). To avoid errors caused by $DB-sql-limitations the use of $DB->get_in_or_equal has been replaced by sql-statements largely, especially in process-relevant code parts.
 
 
 ### New lib function multiple_use() makes a trigger type choosable for a single workflow n-times
