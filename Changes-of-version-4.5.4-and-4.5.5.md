@@ -32,7 +32,7 @@ For every workflow you can now define whether the triggers for course selections
 
 To reduce the abundant information about the course selection in workflow overview some informations are shifted to the tooltips of the trigger and the information, how many courses are already part of the process is shifted to the workflow panel.
 
-<img src="http://v2202406227872275308.bestsrv.de/images/TriggerTooltip_InProcess.png" width="70%" height="70%" alt="Trigger Tooltips and In-Process Indication">
+<img src="http://v2202406227872275308.bestsrv.de/images/TriggerTooltip_InProcess.png" width="85%" height="85%" alt="Trigger Tooltips and In-Process Indication">
 
 
 ### Provide possibility to delete invalid/outdated process error entries
@@ -42,7 +42,7 @@ Now it is possible to delete process errors which have no workflow-ID or step-ID
 
 ### Workflowoverview: place new link to run lifecycle task in timetrigger row
 
-Especially for debugging reasons it is now possible to start the lifecycle task (which is usually scheduled) via a link in the timetrigger panel of the workflow overview. The job now writes a line for every course which is processed as well.
+Especially for debugging reasons it is now possible to start the lifecycle task (which is usually scheduled) via a link in the timetrigger panel of the workflow overview. In debugging mode the job writes a line for every course which is processed as well (course id and status).
 
 <img src="http://v2202406227872275308.bestsrv.de/images/RUN.png" width="70%" height="70%" alt="Start Lifecycle Task in workflowoverview">
 
