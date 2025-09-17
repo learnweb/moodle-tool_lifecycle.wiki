@@ -5,7 +5,7 @@
 
 ### Introduce a step option to define an individual target step in case of rollback (issue #213)
 
-Now it's possible to define for every workflow step another step from which the process in case of a rollback delay run off shall start the process for the course again.
+Now it's possible to define for every workflow step a target step from which the process in case of a expired rollback delay is supposed to restart the process for the course again.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/targetstepindex.png" width="70%" height="70%" alt="Define Rollback Target Step">
 
