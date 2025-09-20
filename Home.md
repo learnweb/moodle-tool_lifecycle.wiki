@@ -29,4 +29,6 @@
 
 [Changes of version 4.5 in detail](https://github.com/learnweb/moodle-tool_lifecycle/wiki/Changes-of-version-4.5-in-detail) Documentation of the numerous changes of version 4.5 of the lifecycle plugin
 
+[Changes of version 4.5.5 in detail](https://github.com/learnweb/moodle-tool_lifecycle/wiki/Changes-of-version-4.5.4-and-4.5.5) A summary of the key changes of version 4.5.5 of the lifecycle plugin
+
 [Common subplugin features](https://github.com/learnweb/moodle-tool_lifecycle/wiki/Common-subplugin-features) - Common features of the step AND the trigger subplugins as well
