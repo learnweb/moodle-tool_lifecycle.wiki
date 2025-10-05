@@ -1,4 +1,4 @@
-# Version 4.5.5 (v4.5-r6, 2025-09-14)
+# Version 4.5.5 (v4.5-r6, 2025-10-02)
 
 ## Introduce a step option to define an individual target step in case of rollback (issue #213)
 
