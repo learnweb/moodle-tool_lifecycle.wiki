@@ -29,7 +29,7 @@ For every workflow you can now define whether the triggers for course selections
 
 To reduce the abundant information about the course selection in workflow overview some informations are shifted to the tooltips of the trigger and the information, how many courses are already part of the process is shifted to the workflow panel.
 
-<img src="http://v2202406227872275308.bestsrv.de/images/TriggerTooltip_InProcess.png" width="85%" height="85%" alt="Trigger Tooltips and In-Process Indication">
+<img src="http://v2202406227872275308.bestsrv.de/images/TriggerTooltip_InProcess2.png" width="85%" height="85%" alt="Trigger Tooltips and In-Process Indication">
 
 
 ## Provide possibility to delete invalid/outdated process error entries
