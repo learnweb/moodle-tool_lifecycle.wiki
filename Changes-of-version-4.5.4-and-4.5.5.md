@@ -45,6 +45,8 @@ Especially for debugging reasons it is now possible to start the lifecycle task 
 
 ## Further changes of this version:
 
+* Display time as usertime, not UTC (Issue #188)
+* A lack of capability is now the only reason not to render the manage courses sec nav link (issue #198)
 * Trigger categories: improve cat listing in frozen edit form
 * Workflowoverview Course selection: show run-link only when workflow is active
 * Display error time in errors table
