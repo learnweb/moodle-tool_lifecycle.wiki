@@ -41,7 +41,7 @@ Now it is possible to delete process errors which have no workflow-ID or step-ID
 
 Especially for debugging reasons it is now possible to start the lifecycle task (which is usually scheduled) via a link in the timetrigger panel of the workflow overview. In debugging mode the job writes a line for every course which is processed as well (course id and status).
 
-++++++++++++++++++++
+<img src="http://v2202406227872275308.bestsrv.de/images/RUN.png" width="70%" height="70%" alt="Start Lifecycle Task in workflowoverview">
 
 ## Further changes of this version:
 
