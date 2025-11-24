@@ -8,15 +8,13 @@
 
 * **Customfield semester** - Trigger courses by the course custom field 'semester'
 
-* **Exclude delayed** - Exludes all courses which were delayed by user interaction. _Depracated. Will be removed with version 5.0._
+* **Exclude delayed** - Includes all courses which have currently the status delayed.
 
-* **Exclude site course** - Excludes the site course from this workflow. _Depracated. Will be removed with version 5.0._
+* **Last access** - Triggers when a specifiable period after the last access to the course has passed.
 
-* **Last access** - Triggers when a specifiable period after the last access of course is over.
+* **Manual trigger** - Entitles authorized non-admins to initiate this workflow.
 
-* **Manual trigger** - Entitles authorized not-admins to initiate this workflow.
-
-* **Semester independent trigger** - Include or exclude courses that have no start date.
+* **Semester independent trigger** - Include or exclude courses that have no valid start date or no appointed custom field semester.
 
 * **Specific date** - Defines time slots at which this workflow should run.
 
