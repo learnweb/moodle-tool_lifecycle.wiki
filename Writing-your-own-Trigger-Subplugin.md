@@ -4,13 +4,14 @@ To create a new trigger subplugin, start with creating a subfolder in the folder
 
 * [lang file](#lang-file)
 * [lip.php](#libphp) with the functions:
-   * `check_course(null, null)`
+   * `check_course(course, triggerid)`
    * `get_subpluginname()`
 * [version.php](#versionphp)
 
 ## Functionality of a trigger subplugin
 
-A trigger subplugin has the responsibility to check whether a process should be started for a course. There are two relevant functions for this purpose, which are placed within the lib.php: `check_course(...)` and `get_course_recordset_where(...)`. Besides this function most of the code described below is boiler plate code, necessary to guarantee the proper functioning of the trigger.
+A trigger subplugin has the responsibility to check whether a process should be started for a course. There are two relevant functions for this purpose, which are placed within the lib.php: `get_course_recordset_where(...)` and `check_course(..)`. Besides these functions most of the code described below is boiler plate code, necessary to guarantee the proper functioning of the trigger.
+**Be aware:** If your trigger works completely by means of the where sql-clause you write in the function get_course_recordset_where(..) you just have return your trigger::response in your check_course function. But if you want to execute php code for every course during the trigger selection process you have to place your code in the function check_course(..) AND you have to implement a function check_course_code() which returns true.
 
 ## File structure
 
