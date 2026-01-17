@@ -10,7 +10,7 @@ With the trigger 'acitivity' you are able to trigger all courses that have at le
 
 <img src="http://v2202406227872275308.bestsrv.de/images/Activity_Trigger2.png" width="70%" height="70%" alt="You can choose one or more acitivities" style="border:1px solid black;">
 
-## Introduce new trigger 'opencast'
+## New trigger 'opencast'
 
 One special acitivity trigger is the new opencast trigger. Trigger all courses that have at least one instance of the opencast activity AND/OR one instance of the defined LTI type(s) (=External Tool).
 
@@ -20,7 +20,7 @@ One special acitivity trigger is the new opencast trigger. Trigger all courses t
 
 <img src="http://v2202406227872275308.bestsrv.de/images/Opencast_Trigger2.png" width="70%" height="70%" alt="Define activities and/or LTI types" style="border:1px solid black;">
 
-## Introduce new step 'setcustomfield'
+## New step 'setcustomfield'
 
 With this new step you a value can be set in a customfield.
 
@@ -30,7 +30,7 @@ With this new step you a value can be set in a customfield.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/Setcustomfield_Step2.png" width="70%" height="70%" alt="Define custom field and value to set" style="border:1px solid black;">
 
-## lifecycle-backups: new filter option 'create date' and option to bulk-delete backups
+## Lifecycle-backups: new filter option 'create date' and option to bulk-delete backups
 
 A new filter option "date created" is added to filter form of the lifecycle backups page. With this filter option in use you are able to delete all filtered backups at once.
 
@@ -48,7 +48,7 @@ Proceed or rollback all waiting admin approvals at once.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/ComingSoon.png" width="70%" height="70%" alt="Proceed or rollback all waiting admin approvals at once" style="border:1px solid black;">
 
-## Add option to define sysadmin(s) to receive notifications when course is triggered for an admin approve step instance
+## Add option to define the sysadmin(s) to receive notifications when course is triggered for an admin approve step instance
 
 Up to now only the main admin got the notifications send out by the admin approve step. Now the sysadmin can define one or more administrators to receive these messages.
 
