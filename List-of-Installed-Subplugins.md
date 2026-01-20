@@ -1,4 +1,4 @@
-### Installed Triggers
+### Build-in Triggers
 
 * **Activity trigger** - Selects all courses with at least one instance of the eligible activity or activity set.
 
@@ -30,7 +30,7 @@
 ***
 
 
-### Installed Steps
+### Build-in Steps
 
 * **Admin approve** - Demands an approval of any sysadmin before coninuing the workflow.
 
