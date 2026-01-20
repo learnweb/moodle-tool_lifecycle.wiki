@@ -1,5 +1,7 @@
 ### Installed Triggers
 
+* **Activity trigger** - Selects all courses with at least one instance of the eligible activity or activity set.
+
 * **By roles** - Triggers if a specified role is misssing in a course for a certain timespan.
 
 * **Categories** - Selects all courses of a course category.
@@ -10,9 +12,13 @@
 
 * **Exclude delayed** - Includes all courses which have currently the status delayed.
 
+* **End date trigger** - Defines the time that has to pass after the course end date has been reached before this workflow starts.
+
 * **Last access** - Triggers when a specifiable period after the last access to the course has passed.
 
 * **Manual trigger** - Entitles authorized non-admins to initiate this workflow.
+
+* **Opencast trigger** - Selects all courses with at least one Opencast video integration.
 
 * **Semester independent trigger** - Include or exclude courses that have no valid start date or no appointed custom field semester.
 
@@ -42,3 +48,6 @@
 
 * **Move Category** - Moves all triggered courses to a defined course category.
 
+* **Create Adhoc Backup Step** - Enforces the backup of scheduled courses immediately by using adhoc tasks.
+
+* **Set course custom field step** - Sets a course custom field.
