@@ -46,13 +46,13 @@ Change to the new option "Bulk Edit" in your remaining courses lists and you can
 
 Proceed or rollback all waiting admin approvals at once.
 
-<img src="http://v2202406227872275308.bestsrv.de/images/ComingSoon.png" width="70%" height="70%" alt="Proceed or rollback all waiting admin approvals at once" style="border:1px solid black;">
+<img src="http://v2202406227872275308.bestsrv.de/images/ProceedRollbackall.png" width="70%" height="70%" alt="Admin Approve: Proceed all and Rollback all buttons are back" style="border:1px solid black;">
 
 ## Add option to define the sysadmin(s) to receive notifications when course is triggered for an admin approve step instance
 
 Up to now only the main admin got the notifications send out by the admin approve step. Now the sysadmin can define one or more administrators to receive these messages.
 
-<img src="http://v2202406227872275308.bestsrv.de/images/ProceedRollbackall.png" width="70%" height="70%" alt="Admin Approve: Proceed all and Rollback all buttons are back" style="border:1px solid black;">
+<img src="http://v2202406227872275308.bestsrv.de/images/AdminApproveStepNotifications.png" width="70%" height="70%" alt="Define who is going to receive the admin approve step notifications" style="border:1px solid black;">
 
 
 ***
