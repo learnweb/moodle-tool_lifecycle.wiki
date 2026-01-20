@@ -38,7 +38,7 @@ A new filter option "date created" is added to filter form of the lifecycle back
 
 ## Manage courses: Add Bulk Editing option to the remaining courses list
 
-Change to the new option "Bulk Edit" in your needed attention and remaining courses lists and you can work on multiple courses and save them at once.
+Change to the new option "Bulk Edit" in your remaining courses lists and you can work on multiple courses and save them at once.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/BulkeditManualWorkflowTable.png" width="70%" height="70%" alt="Change to bulk edit mode to work on multiple courses at once" style="border:1px solid black;">
 
@@ -52,7 +52,7 @@ Proceed or rollback all waiting admin approvals at once.
 
 Up to now only the main admin got the notifications send out by the admin approve step. Now the sysadmin can define one or more administrators to receive these messages.
 
-<img src="http://v2202406227872275308.bestsrv.de/images/ComingSoon.png" width="70%" height="70%" alt="Define Admin Approval's notification receivers" style="border:1px solid black;">
+<img src="http://v2202406227872275308.bestsrv.de/images/ProceedRollbackall.png" width="70%" height="70%" alt="Admin Approve: Proceed all and Rollback all buttons are back" style="border:1px solid black;">
 
 
 ***
