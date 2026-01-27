@@ -15,11 +15,11 @@ From now on there are three ways to get rid of old backup files:
 ***
 <img src="http://v2202406227872275308.bestsrv.de/images/ComingSoon.png" width="70%" height="70%" alt="Activate the cleanup_task in the site administration" style="border:1px solid black;">
 
-3. If you plan to delete lifecycle course backup files from time to time manually you use the new date filter of the coursebackups page (publish in lifecycle version 5.0).
+3. If you plan to delete lifecycle course backup files from time to time manually you use the new date filter of the coursebackups page (published with lifecycle version 5.0).
 
 <img src="http://v2202406227872275308.bestsrv.de/images/ComingSoon.png" width="70%" height="70%" alt="Use the course backups page to delete backups manually" style="border:1px solid black;">
 
-## workflowoverview: Add a dropdown to switch to a different workflow
+## Workflowoverview: Add a dropdown to switch to a different workflow
 
 If you are in the details view of a workflow you can jump to any other workflow directly by selecting its entry in the new select field.
 
