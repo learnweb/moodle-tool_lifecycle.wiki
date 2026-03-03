@@ -36,8 +36,8 @@ Thanks to Philipp Memmel of bycs-lp!
 
 Until now, setting the fields “Maximum number of backups per cron” (step createbackup) and “Maximum number of courses deleted per cron” (step coursedelete) to zero prevented any courses from being processed in these steps.
 
-Important: When upgrading the plugin to this new version, all step instances with a value of zero in these fields will automatically be set to “stopped” using the new stop feature.
+**Important:** When upgrading the plugin to this new version, all step instances with a value of zero in these fields will automatically be set to “stopped” using the new stop feature.
 
-From now on, a value of zero means — as is standard for Moodle settings — no limit.
+From now on, a value of zero means — as is standard for Moodle settings — **no limit**.
 
 
