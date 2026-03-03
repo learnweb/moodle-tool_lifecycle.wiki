@@ -32,9 +32,6 @@ A new function "" has been added to the step lib where you can filter allowed st
 
 Thanks to Philipp Memmel of bycs-lp!
 
-
-<img src="http://v2202406227872275308.bestsrv.de/images/SubpluginIcons.png" width="70%" height="70%" alt="Icons for all lifecycle subplugins" style="border:1px solid black;">
-
 ## Steps createbackup, deletecourse: fix maximum per cron bug
 
 Until now, setting the fields “Maximum number of backups per cron” (step createbackup) and “Maximum number of courses deleted per cron” (step coursedelete) to zero prevented any courses from being processed in these steps.
