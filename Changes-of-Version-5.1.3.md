@@ -1,4 +1,4 @@
-# Version 5.1.3 (v5.1-r4, 2026-03-03
+# Version 5.1.3 (v5.1-r4, 2026-03-03)
 
 ## Steps createbackup, deletecourse: fix maximum per cron bug
 
