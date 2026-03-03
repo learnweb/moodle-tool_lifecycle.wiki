@@ -33,7 +33,7 @@ Thanks to Philipp Memmel of bycs-lp!
 
 To get rid of processes of courses that do not exist anymore a deletion-task has been added to the livecycle_cleanup_task.
 
-## Add interactions filter at user level (PR #291 by bycs)
+## Add interactions filter at user level (PR #291 by bycs-lp)
 
 A new function "get_available_actions_for_user" has been added to the step lib where you can filter allowed step actions at user level. Your local code should go here: https://github.com/PhMemmel/moodle-tool_lifecycle/blob/cea46e98c1ab3cac1efb030bda802ed3fa885209/step/interactionlib.php#L125
 
