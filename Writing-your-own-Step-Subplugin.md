@@ -112,22 +112,6 @@ This method has to be implemented. It returns the technical name of your step su
 There are additional functions that can offer features that trigger and steps have in common:
 [[Common subplugin features|Common-subplugin-features]]
 
-### settings.php ###
-
-A *settings.php* can be used to define specific settings for the step. This file is parsed automatically and appended to the *General & Subplugins* administration view. You can use the variable `$settings` to append new settings options or use `$ADMIN->add(...)` to add any other navigation node to the admin settings. An example for a working *settings.php* is:
-
-    defined('MOODLE_INTERNAL') || die();
-    
-    require_once(__DIR__ . '/lib.php');
-    
-    if ($hassiteconfig) {
-
-    $ADMIN->add('lifecycle_category', new admin_externalpage('lifecyclestep_adminapprove_manage',
-            get_string('manage-adminapprove', 'lifecyclestep_adminapprove'),
-            new moodle_url('/admin/tool/lifecycle/step/adminapprove/index.php')));
-
-    }
-
 For settings that are specific to an instance of a step have a look at [[Common subplugin features|Common-subplugin-features]].
 
 ## version.php ##
