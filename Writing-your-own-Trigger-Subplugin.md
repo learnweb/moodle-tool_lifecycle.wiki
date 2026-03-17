@@ -68,19 +68,6 @@ public function get_course_recordset_where($triggerid) {
 There are additional functions that can offer features that trigger and steps have in common:
 [[Common subplugin features|Common-subplugin-features]]
 
-### settings.php ###
-
-A *settings.php* can be used to define specific settings for the trigger. This file is parsed automatically and appended to the *General & Subplugins* administration view. You can use the variable `$settings` to append new settings options. An example for a working *settings.php* is:
-
-    defined('MOODLE_INTERNAL') || die();
-    
-    require_once(__DIR__ . '/lib.php');
-    
-    $settings->add(new admin_setting_configduration('cleanupcoursestrigger_startdatedelay_delay',
-        get_string('delay', 'cleanupcoursestrigger_startdatedelay'),
-        get_string('delay', 'cleanupcoursestrigger_startdatedelay'),`16416000));
-
-For settings that are specific to an instance of a trigger have a look at [[Common subplugin features|Common-subplugin-features]].
 
 ### version.php ###
 
