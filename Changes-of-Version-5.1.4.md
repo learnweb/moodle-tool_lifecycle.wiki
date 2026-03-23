@@ -2,7 +2,7 @@
 
 ## Introduce new trigger: Neverused
 
-You define the age of a course in days after creation and a course is triggered if it is older than that and there is just one participant enrolled and the course contains only one course module, which is the news forum and which is empty.
+You define the age of a course in days after creation and a course is triggered if it is older than that and if there is just one participant enrolled and the course contains only one course module, which is the news forum, which is empty.
 
 <img src="http://v2202406227872275308.bestsrv.de/images/neverusedtrigger.png" width="70%" height="70%" alt="New trigger neverused" style="border:1px solid black;">
 
