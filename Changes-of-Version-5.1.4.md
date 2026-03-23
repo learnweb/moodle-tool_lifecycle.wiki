@@ -42,7 +42,7 @@ With this Pull Request from Ostfalia the workflow table should be more robust in
 
 ## Fix course table search for course id
 
-## Triggered courses in workflow-table: select button only if course has label "ok"
+## Triggered courses in workflow-table: Show the select-button only if a course has the label "ok"
 
 ## Fix errortime in process errors table PR #296
 
