@@ -23,7 +23,7 @@ To get the trigger customfieldsemester's tests running the dependency to the cus
 ## Add course deletion protocol
 
 From now on when a course is deleted a protocol table dataset is written which contains the course id, step id, amount of participants, amount of modules and the deletion date.
-In future releases a UI-Interface to watch and export the protocal data will be provided and there will definitely more informations be stored.
+In future releases a UI-Interface to watch and export the protocol data will be provided and there the number of informations stored for every deleted course will be increased.
 
 ## Make sitecourse trigger and delayed courses trigger common triggers
 
