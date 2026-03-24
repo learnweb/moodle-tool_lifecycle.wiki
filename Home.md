@@ -5,8 +5,6 @@
 
 [Documentation for Administrators](https://github.com/learnweb/moodle-tool_lifecycle/wiki/Documentation-for-Administrators) - Documentation Page for Administrators
 
-[Workflow exchange](https://github.com/learnweb/moodle-tool_lifecycle/wiki/Workflow-definitions) - A page to collect user contributed workflow definitions
-
 [List of Installed Subplugins](https://github.com/learnweb/moodle-tool_lifecycle/wiki/List-of-Installed-Subplugins) - See a list of subplugins included in the lifecycle plugin by default.
 
 [List of Additional Subplugins](https://github.com/learnweb/moodle-tool_lifecycle/wiki/List-of-Additional-Subplugins) - A collection of lifecyce subplugins which are not part of the main plugin
