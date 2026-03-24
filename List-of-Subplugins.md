@@ -1,6 +1,6 @@
-### Build-in Triggers
+**Be aware: The subplugin structure will be replaced by hooks within the next few months!**
 
-Be aware: The subplugin structure will be replaced by hooks within the next few monts!
+### Build-in Triggers
 
 * **Activity** - Selects all courses with at least one instance of the eligible activity or activity set.
 
