@@ -5,7 +5,7 @@
 
 [Documentation for Administrators](https://github.com/learnweb/moodle-tool_lifecycle/wiki/Documentation-for-Administrators) - Documentation Page for Administrators
 
-[List of Subplugins](https://github.com/learnweb/moodle-tool_lifecycle/wiki/List-of-Subplugins) - See a list of subplugins included in the lifecycle plugin by default.
+[List of Subplugins](https://github.com/learnweb/moodle-tool_lifecycle/wiki/List-of-Subplugins) - A list of subplugins included in the lifecycle plugin
 
 
 ***
