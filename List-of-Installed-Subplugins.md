@@ -1,0 +1,1 @@
+This wiki page has a new address now. Please follow this link: [List of Subplugins](https://github.com/learnweb/moodle-tool_lifecycle/wiki/List-of-Subplugins)
