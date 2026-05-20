@@ -6,6 +6,8 @@ You no longer have to install the customfield semester plugin to upgrade/install
 
 ## Introduce new step opencast (compatible with Opencast-Moodle-Plugins version 5+)
 
+Thanks to [ferishili](https://github.com/Opencast-Moodle/moodle-lifecyclestep_opencast/commits?author=ferishili) (ELAN) and [mwuttke](https://github.com/Opencast-Moodle/moodle-lifecyclestep_opencast/issues?q=is%3Aissue%20state%3Aopen%20author%3Amwuttke) (HU-Berlin)! 
+
 This version of the new opencast step detects the opencast episodes and series of the triggered courses of the lifecycle workflow and puts them in a queue so that if the opencast task for deleting opencast episodes runs the next time the deletion process in opencast begins.
 
 There is also a version of the new opencast step for the Opencast-Moodle-Plugins version 4.5 in the branch "opencast_45". This version contains recent changes of ELAN and works different: The deletion process of course videos has to be confirmed for every course by a course teacher.
