@@ -1,17 +1,17 @@
 # Version 5.2.1 (v5.2-r2, 2026-08-17)
 
+## Website Administration: Move Lifecycle from Tools to Courses(!)
+
+Now you find the lifecycle tool under "Courses"!
+
+<img src="http://v2202406227872275308.bestsrv.de/images/UnderCourses.png" width="70%" height="70%" alt="New units for worfklow delays" style="border:1px solid black;">
+
 ## Opencast step: Opencast 5.x-ready and new setting "confirmation mode"
 
 The Opencast step is now compatible - and only works with - Opencast version 5.x.
 Now, as a sysadmin, you can specify for each Step instance whether every course processed by that Step—for example, a course from which Opencast videos are to be removed—must first be approved by a teacher or not. 
 
 <img src="http://v2202406227872275308.bestsrv.de/images/confirmationmode.png" width="70%" height="70%" alt="New trigger neverused" style="border:1px solid black;">
-
-## Website Administration: Move Lifecycle from Tools to Courses(!)
-
-Now you find the lifecycle tool under "Courses"!
-
-<img src="http://v2202406227872275308.bestsrv.de/images/UnderCourses.png" width="70%" height="70%" alt="New units for worfklow delays" style="border:1px solid black;">
 
 ## Introduce course deletion log list
 
